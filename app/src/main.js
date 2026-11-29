@@ -4,7 +4,17 @@ import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { CSS2DRenderer, CSS2DObject } from 'three/addons/renderers/CSS2DRenderer.js';
 import './styles.css';
-import { LESIONS, APPROACHES, TOURS, LESSON_LINKS, LESSON_TITLES } from './phase2-data.js';
+import { LESIONS as LESIONS2, APPROACHES as APPROACHES2, TOURS as TOURS2, LESSON_LINKS, LESSON_TITLES } from './phase2-data.js';
+import { LESIONS3, APPROACHES3, PHASE2_CONES, TOURS3, ENTRY_ZONES, DBS_TARGETS } from './phase3-data.js';
+
+// Phase 3 merge: extend (never replace) the Phase 2 collections.
+const LESIONS = [...LESIONS2, ...LESIONS3];
+const APPROACHES = [...APPROACHES2.map((a) => ({ ...a, cone: PHASE2_CONES[a.id] || null })), ...APPROACHES3];
+const TOURS = [...TOURS2, ...TOURS3];
+{
+  const pit = LESIONS.find((l) => l.id === 'pituitary-adenoma');
+  if (pit && !pit.approaches.length) pit.approaches = ['transsphenoidal'];
+}
 
 const BASE = import.meta.env.BASE_URL || './';
 const MODEL_OPTIMIZED_URL = `${BASE}models/brain-optimized.glb`;
@@ -565,6 +575,16 @@ renderer.domElement.addEventListener('pointerup', (e) => {
   const dy = e.clientY - downPos.y;
   downPos = null;
   if (Math.hypot(dx, dy) > 6) return; // was a drag
+  // Phase 3: entry-zone / DBS markers take priority when visible.
+  const mk = markerPickAt(e.clientX, e.clientY);
+  if (mk && mk.userData.zoneId) {
+    const z = ENTRY_ZONES.find((x) => x.id === mk.userData.zoneId);
+    if (z) { showEntryZone(z); return; }
+  }
+  if (mk && mk.userData.dbsId) {
+    const t = DBS_TARGETS.find((x) => x.id === mk.userData.dbsId);
+    if (t) { showDbsTarget(t); return; }
+  }
   const hit = pickAt(e.clientX, e.clientY);
   if (quizActive) { quizPick(hit); return; }
   const now = performance.now();
@@ -879,6 +899,21 @@ $('btn-fullscreen').addEventListener('click', async () => {
   } catch (e) { console.warn('Fullscreen failed:', e); }
   setTimeout(resize, 100);
 });
+// --- Phase 3: microscope (surgeon) view ---
+let microscopeOn = false;
+function toggleMicroscope(force) {
+  microscopeOn = typeof force === 'boolean' ? force : !microscopeOn;
+  camera.fov = microscopeOn ? 25 : 45;
+  camera.updateProjectionMatrix();
+  controls.rotateSpeed = microscopeOn ? 0.35 : 0.9;
+  controls.zoomSpeed = microscopeOn ? 0.5 : 1.0;
+  controls.panSpeed = microscopeOn ? 0.45 : 0.9;
+  $('microscope-vignette').hidden = !microscopeOn;
+  $('btn-microscope').setAttribute('aria-pressed', String(microscopeOn));
+  requestRender();
+  return microscopeOn;
+}
+$('btn-microscope').addEventListener('click', () => toggleMicroscope());
 $('btn-screenshot').addEventListener('click', () => {
   renderOnce();
   renderer.domElement.toBlob((blob) => {
@@ -1016,6 +1051,7 @@ function applyLayerPreset(preset) {
 function resetSceneState() {
   approachMarks.clear();
   clearLesionMarker();
+  clearApproachCone();
   showAllStructures();
   for (const id of ['clip-axial-on', 'clip-coronal-on', 'clip-sagittal-on']) $(id).checked = false;
   for (const id of ['clip-axial', 'clip-coronal', 'clip-sagittal']) $(id).value = '100';
@@ -1036,6 +1072,25 @@ function lessonLinkButtons(el, sessions) {
   if (!el.children.length) el.innerHTML = '<span class="muted small">—</span>';
 }
 
+// Phase 3: OpenEvidence source link for lesion/approach panels (same pattern
+// as the structure info panel's info-oe block).
+function oeLink(wrapId, elId, url) {
+  const wrap = $(wrapId);
+  const el = $(elId);
+  el.innerHTML = '';
+  if (url) {
+    wrap.hidden = false;
+    const a = document.createElement('a');
+    a.href = url;
+    a.target = '_blank';
+    a.rel = 'noopener';
+    a.textContent = 'Source: OpenEvidence';
+    el.appendChild(a);
+  } else {
+    wrap.hidden = true;
+  }
+}
+
 // --- Modes ---
 let currentMode = 'anatomy';
 function setMode(mode) {
@@ -1044,7 +1099,10 @@ function setMode(mode) {
   $('panel-lesions').hidden = mode !== 'lesions';
   $('panel-approaches').hidden = mode !== 'approaches';
   $('panel-tours').hidden = mode !== 'tours';
+  $('panel-zones').hidden = mode !== 'zones';
   $('panel-quiz').hidden = mode !== 'quiz';
+  if (mode === 'zones') showZoneMarkers();
+  else hideZoneMarkers();
   if (mode !== 'quiz' && quizActive) stopQuiz();
   if (IS_MOBILE && mode !== 'anatomy') $('side').classList.add('open');
   setTimeout(resize, 50);
@@ -1054,16 +1112,18 @@ document.querySelectorAll('.mode-btn').forEach((b) => {
 });
 
 // --- Lesions ---
-let lesionMarker = null;
+let lesionMarker = null; // first marker (kept for compatibility)
+let lesionMarkers = []; // all markers (Phase 3: multi-marker lesions)
 let lesionLabelObj = null;
 let activeLesion = null;
 function clearLesionMarker() {
-  if (lesionMarker) {
-    scene.remove(lesionMarker);
-    lesionMarker.geometry.dispose();
-    lesionMarker.material.dispose();
-    lesionMarker = null;
+  for (const mk of lesionMarkers) {
+    scene.remove(mk);
+    mk.geometry.dispose();
+    mk.material.dispose();
   }
+  lesionMarkers = [];
+  lesionMarker = null;
   lesionLabelObj = null;
   activeLesion = null;
   const d = $('lesion-detail');
@@ -1071,25 +1131,38 @@ function clearLesionMarker() {
   document.querySelectorAll('#lesions-list button').forEach((b) => b.classList.remove('active'));
   requestRender();
 }
+function lesionMarkerPos(spec, fallbackRadius) {
+  const anchor = findMesh(spec.anchor.label, spec.anchor.side);
+  if (!anchor) return null;
+  if (!anchor.visible) applyCategoryVisible(anchor.userData.brain.category, true);
+  const { center, size } = groupCenter(anchor);
+  const radius = spec.radius ?? fallbackRadius;
+  const r = Math.max(size.x, size.y, size.z) * 0.5 + radius;
+  const off = new THREE.Vector3(...(spec.offset || [0, 0.5, 0])).normalize().multiplyScalar(r * 0.55);
+  return { pos: center.clone().add(off), radius };
+}
 function showLesion(lesion) {
   clearLesionMarker();
   approachMarks.clear();
   activeLesion = lesion;
-  const anchor = findMesh(lesion.anchor.label, lesion.anchor.side);
-  if (!anchor) return false;
-  if (!anchor.visible) applyCategoryVisible(anchor.userData.brain.category, true);
-  const { center, size } = groupCenter(anchor);
-  const r = Math.max(size.x, size.y, size.z) * 0.5 + lesion.radius;
-  const off = new THREE.Vector3(...lesion.offset).normalize().multiplyScalar(r * 0.55);
-  const pos = center.clone().add(off);
-  const geo = new THREE.SphereGeometry(lesion.radius, 32, 24);
-  const mat = new THREE.MeshStandardMaterial({
-    color: lesion.color, transparent: true, opacity: 0.55, roughness: 0.35, depthWrite: false,
-  });
-  lesionMarker = new THREE.Mesh(geo, mat);
-  lesionMarker.position.copy(pos);
-  lesionMarker.renderOrder = 5;
-  scene.add(lesionMarker);
+  const specs = lesion.markers && lesion.markers.length ? lesion.markers : [lesion];
+  let pos = null;
+  for (const spec of specs) {
+    const got = lesionMarkerPos(spec, lesion.radius);
+    if (!got) continue;
+    const geo = new THREE.SphereGeometry(got.radius, 32, 24);
+    const mat = new THREE.MeshStandardMaterial({
+      color: lesion.color, transparent: true, opacity: 0.55, roughness: 0.35, depthWrite: false,
+    });
+    const mk = new THREE.Mesh(geo, mat);
+    mk.position.copy(got.pos);
+    mk.renderOrder = 5;
+    scene.add(mk);
+    lesionMarkers.push(mk);
+    if (!pos) pos = got.pos;
+  }
+  if (!lesionMarkers.length) return false;
+  lesionMarker = lesionMarkers[0];
   const div = document.createElement('div');
   div.className = 'lesion-label';
   div.textContent = lesion.name;
@@ -1123,6 +1196,7 @@ function showLesion(lesion) {
   }
   if (!apEl.children.length) apEl.innerHTML = '<span class="muted small">No preset (see approach text above).</span>';
   lessonLinkButtons($('lesion-lessons'), lesion.lessons);
+  oeLink('lesion-oe-wrap', 'lesion-oe', lesion.oe_url);
   document.querySelectorAll('#lesions-list button').forEach((b) =>
     b.classList.toggle('active', b.getAttribute('data-lesion') === lesion.id));
   flyTo(pos.clone().add(new THREE.Vector3(lesion.radius * 4, lesion.radius * 2, lesion.radius * 4)), pos);
@@ -1145,12 +1219,46 @@ $('btn-lesion-clear').addEventListener('click', () => { clearLesionMarker(); app
 
 // --- Approaches ---
 let activeApproach = null;
+let approachCone = null;
+function clearApproachCone() {
+  if (approachCone) {
+    scene.remove(approachCone);
+    approachCone.geometry.dispose();
+    approachCone.material.dispose();
+    approachCone = null;
+  }
+  requestRender();
+}
+function buildApproachCone(ap) {
+  clearApproachCone();
+  if (!ap.cone || !ap.target || !ap.target.length) return false;
+  const targetMesh = findMesh(ap.target[0], null);
+  if (!targetMesh) return false;
+  const { center } = groupCenter(targetMesh);
+  const dir = new THREE.Vector3(...ap.cone.dir).normalize(); // target -> entry
+  const len = ap.cone.length || 0.15;
+  const geo = new THREE.ConeGeometry(ap.cone.radius || 0.04, len, 28, 1, true);
+  const mat = new THREE.MeshStandardMaterial({
+    color: 0x111111, transparent: true, opacity: 0.14, roughness: 0.6,
+    depthWrite: false, side: THREE.DoubleSide,
+  });
+  approachCone = new THREE.Mesh(geo, mat);
+  // ConeGeometry apex is +Y; orient apex toward the target.
+  approachCone.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), dir.clone().negate());
+  approachCone.position.copy(center.clone().add(dir.clone().multiplyScalar(len / 2)));
+  approachCone.renderOrder = 4;
+  approachCone.userData.approachId = ap.id;
+  scene.add(approachCone);
+  requestRender();
+  return true;
+}
 function applyApproach(ap) {
   activeApproach = ap;
   clearLesionMarker();
   approachMarks.clear();
   showAllStructures();
   applyLayerPreset(ap.layers);
+  buildApproachCone(ap);
   for (const name of ap.target) {
     const m = findMesh(name, null);
     if (m) for (const g of groupOf(m)) approachMarks.set(g, new THREE.Color(0x1a7f37));
@@ -1165,7 +1273,7 @@ function applyApproach(ap) {
   $('approach-name').textContent = ap.name;
   $('approach-indication').textContent = ap.indication;
   $('approach-corridor').textContent = ap.corridor;
-  $('approach-structures').textContent = `Target (green): ${ap.target.join(', ')}. At risk (red): ${ap.atRisk.join(', ')}.`;
+  $('approach-structures').textContent = `Target (green): ${ap.target.join(', ')}. At risk (red): ${ap.atRisk.join(', ')}. The transparent cone shows the surgical corridor from entry to target.`;
   const lesEl = $('approach-lesions');
   lesEl.innerHTML = '';
   for (const lid of ap.lesions) {
@@ -1179,6 +1287,7 @@ function applyApproach(ap) {
   }
   if (!lesEl.children.length) lesEl.innerHTML = '<span class="muted small">—</span>';
   lessonLinkButtons($('approach-lessons'), ap.lessons);
+  oeLink('approach-oe-wrap', 'approach-oe', ap.oe_url);
   document.querySelectorAll('#approaches-list button').forEach((b) =>
     b.classList.toggle('active', b.getAttribute('data-approach') === ap.id));
   requestRender();
@@ -1186,6 +1295,7 @@ function applyApproach(ap) {
 }
 function clearApproach() {
   activeApproach = null;
+  clearApproachCone();
   approachMarks.clear();
   $('approach-detail').hidden = true;
   document.querySelectorAll('#approaches-list button').forEach((b) => b.classList.remove('active'));
@@ -1221,6 +1331,14 @@ function applyTourStep() {
   $('btn-tour-next').textContent = tourStep === activeTour.steps.length - 1 ? 'Finish ✓' : 'Next →';
   if (step.isolateCategory) isolateCategory(step.isolateCategory);
   if (step.layers) applyLayerPreset(step.layers);
+  if (step.clip) {
+    // Phase 3: optional clipping-plane preset per tour step (e.g. S2 coronal).
+    const onEl = $(`clip-${step.clip.axis}-on`);
+    const slEl = $(`clip-${step.clip.axis}`);
+    if (onEl) onEl.checked = true;
+    if (slEl) slEl.value = String(step.clip.pct ?? 55);
+    applyClipFromUI();
+  }
   if (step.view) setView(step.view);
   if (step.select) {
     const m = findMesh(step.select.label, step.select.side);
@@ -1274,18 +1392,185 @@ function buildToursUI() {
   }
 }
 
+// --- Phase 3: brainstem safe entry zones + DBS targets ---
+let zoneMarkers = []; // [{mesh, zone}]
+let dbsMarkers = []; // [{mesh, target}]
+let dbsVisible = false;
+function makePointMarker(pos, color, radius, labelText, labelClass) {
+  const geo = new THREE.SphereGeometry(radius, 20, 16);
+  const mat = new THREE.MeshStandardMaterial({
+    color, transparent: true, opacity: 0.85, roughness: 0.35, depthWrite: false,
+  });
+  const mk = new THREE.Mesh(geo, mat);
+  mk.position.copy(pos);
+  mk.renderOrder = 6;
+  const div = document.createElement('div');
+  div.className = labelClass;
+  div.textContent = labelText;
+  const lab = new CSS2DObject(div);
+  lab.position.set(0, radius * 1.6, 0);
+  mk.add(lab);
+  scene.add(mk);
+  return mk;
+}
+function anchorWorldPos(anchorSpec, offset) {
+  const m = findMesh(anchorSpec.label, anchorSpec.side);
+  if (!m) return null;
+  if (!m.visible) applyCategoryVisible(m.userData.brain.category, true);
+  const { center } = groupCenter(m);
+  return { pos: center.clone().add(new THREE.Vector3(...(offset || [0, 0, 0]))), mesh: m };
+}
+function buildZoneMarkers() {
+  for (const z of ENTRY_ZONES) {
+    const got = anchorWorldPos(z.anchor, z.offset);
+    if (!got) continue;
+    const mk = makePointMarker(got.pos, 0x137333, 0.006, z.name.split(' (')[0], 'zone-label');
+    mk.userData.zoneId = z.id;
+    mk.visible = false;
+    zoneMarkers.push({ mesh: mk, zone: z });
+  }
+}
+function buildDbsMarkers() {
+  for (const t of DBS_TARGETS) {
+    const got = anchorWorldPos(t.anchor, [0, 0.004, 0]);
+    if (!got) continue;
+    const mk = makePointMarker(got.pos, 0x111111, 0.006, t.id.toUpperCase(), 'dbs-label');
+    mk.userData.dbsId = t.id;
+    mk.visible = false;
+    dbsMarkers.push({ mesh: mk, target: t });
+  }
+}
+function showZoneMarkers() {
+  if (!zoneMarkers.length) buildZoneMarkers();
+  for (const z of zoneMarkers) z.mesh.visible = true;
+  requestRender();
+}
+function hideZoneMarkers() {
+  for (const z of zoneMarkers) z.mesh.visible = false;
+  requestRender();
+}
+function showEntryZone(zone) {
+  showZoneMarkers();
+  $('zone-detail').hidden = false;
+  $('zone-name').textContent = zone.name;
+  $('zone-text').textContent = zone.detail;
+  $('zone-avoid').textContent = zone.avoid;
+  document.querySelectorAll('#zones-list button').forEach((b) =>
+    b.classList.toggle('active', b.getAttribute('data-zone') === zone.id));
+  const rec = zoneMarkers.find((z) => z.zone.id === zone.id);
+  if (rec) {
+    const p = rec.mesh.position.clone();
+    flyTo(p.clone().add(new THREE.Vector3(0.09, 0.05, 0.09)), p);
+  }
+  requestRender();
+  return true;
+}
+function buildZonesUI() {
+  const wrap = $('zones-list');
+  wrap.innerHTML = '';
+  for (const zone of ENTRY_ZONES) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('data-zone', zone.id);
+    b.textContent = zone.name;
+    b.addEventListener('click', () => showEntryZone(zone));
+    wrap.appendChild(b);
+  }
+}
+$('btn-zone-clear').addEventListener('click', () => {
+  hideZoneMarkers();
+  $('zone-detail').hidden = true;
+  document.querySelectorAll('#zones-list button').forEach((b) => b.classList.remove('active'));
+});
+function showDbsTarget(target) {
+  setDbsVisible(true);
+  const chk = $('chk-dbs');
+  if (chk) chk.checked = true;
+  $('dbs-detail').hidden = false;
+  $('dbs-name').textContent = target.name;
+  $('dbs-text').textContent = target.detail;
+  $('dbs-risk').textContent = target.risk;
+  document.querySelectorAll('#dbs-list button').forEach((b) =>
+    b.classList.toggle('active', b.getAttribute('data-dbs') === target.id));
+  const rec = dbsMarkers.find((d) => d.target.id === target.id);
+  if (rec) {
+    const p = rec.mesh.position.clone();
+    flyTo(p.clone().add(new THREE.Vector3(0.09, 0.05, 0.09)), p);
+  }
+  requestRender();
+  return true;
+}
+function setDbsVisible(on) {
+  dbsVisible = !!on;
+  if (dbsVisible && !dbsMarkers.length) buildDbsMarkers();
+  for (const d of dbsMarkers) d.mesh.visible = dbsVisible;
+  if (!dbsVisible) $('dbs-detail').hidden = true;
+  requestRender();
+  return dbsVisible;
+}
+function buildDbsUI() {
+  const wrap = $('dbs-list');
+  wrap.innerHTML = '';
+  for (const t of DBS_TARGETS) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('data-dbs', t.id);
+    b.textContent = t.name;
+    b.addEventListener('click', () => showDbsTarget(t));
+    wrap.appendChild(b);
+  }
+}
+$('chk-dbs').addEventListener('change', (e) => setDbsVisible(e.target.checked));
+function markerPickAt(clientX, clientY) {
+  const rect = renderer.domElement.getBoundingClientRect();
+  pointer.x = ((clientX - rect.left) / rect.width) * 2 - 1;
+  pointer.y = -((clientY - rect.top) / rect.height) * 2 + 1;
+  raycaster.setFromCamera(pointer, camera);
+  const cands = [
+    ...zoneMarkers.filter((z) => z.mesh.visible).map((z) => z.mesh),
+    ...dbsMarkers.filter((d) => d.mesh.visible).map((d) => d.mesh),
+  ];
+  if (!cands.length) return null;
+  const hits = raycaster.intersectObjects(cands, false);
+  return hits.length ? hits[0].object : null;
+}
+
 // --- Quiz ---
 let quizActive = false;
 let quizTarget = null; // representative mesh
 let quizScore = 0;
 let quizTotal = 0;
 let quizAnswered = false;
+let quizStreak = 0;
+let quizBestStreak = 0;
+let quizCategory = 'all';
+const QUIZ_CATEGORIES = {
+  all: null,
+  vessels: ['arteries', 'veins_sinuses'],
+  nerves: ['cranial_nerves'],
+  tracts: ['tracts', 'white_matter'],
+  deep: ['deep_grey', 'diencephalon', 'brainstem', 'ventricles'],
+  cortex: ['cortex', 'cerebellum'],
+};
+function setQuizCategory(cat) {
+  quizCategory = QUIZ_CATEGORIES.hasOwnProperty(cat) ? cat : 'all';
+  const sel = $('quiz-category');
+  if (sel) sel.value = quizCategory;
+  if (quizActive) nextQuizQuestion();
+  return quizCategory;
+}
 function quizPool() {
+  const cats = QUIZ_CATEGORIES[quizCategory];
   const seen = new Set();
   const pool = [];
   for (const m of meshes) {
     const d = m.userData.brain;
-    if (!d.core || !m.visible) continue;
+    if (!m.visible) continue;
+    // 'all' keeps the Phase 2 core-only pool; a category filter draws from
+    // every visible structure in those categories (arteries / veins /
+    // nerves / tracts are non-core in the manifest).
+    if (!cats && !d.core) continue;
+    if (cats && !cats.includes(d.category)) continue;
     const key = d.bxId !== undefined && d.bxId !== null ? `id:${d.bxId}` : `mesh:${m.uuid}`;
     if (seen.has(key)) continue;
     seen.add(key);
@@ -1309,7 +1594,10 @@ function startQuiz() {
   quizActive = true;
   quizScore = 0;
   quizTotal = 0;
+  quizStreak = 0;
+  quizBestStreak = 0;
   $('quiz-score').textContent = 'Score 0 / 0';
+  $('quiz-streak').textContent = 'Streak 0';
   $('quiz-bar').hidden = false;
   if (IS_MOBILE) $('side').classList.remove('open');
   nextQuizQuestion();
@@ -1327,10 +1615,13 @@ function quizPick(mesh) {
   const fb = $('quiz-feedback');
   if (correct) {
     quizScore += 1;
+    quizStreak += 1;
+    if (quizStreak > quizBestStreak) quizBestStreak = quizStreak;
     fb.textContent = '✓ Correct!';
     fb.className = 'quiz-feedback ok';
     selectMesh(quizTarget);
   } else {
+    quizStreak = 0;
     const d = quizTarget.userData.brain;
     const want = d.side && d.side !== 'median' ? `${d.label} (${sideLabel(d.side)})` : d.label;
     const got = mesh ? mesh.userData.brain.label : 'nothing';
@@ -1340,8 +1631,10 @@ function quizPick(mesh) {
     selectMesh(quizTarget, { fly: true });
   }
   $('quiz-score').textContent = `Score ${quizScore} / ${quizTotal}`;
+  $('quiz-streak').textContent = `Streak ${quizStreak} · Best ${quizBestStreak}`;
   return true;
 }
+$('quiz-category').addEventListener('change', (e) => setQuizCategory(e.target.value));
 $('btn-quiz-start').addEventListener('click', startQuiz);
 $('btn-quiz-next').addEventListener('click', nextQuizQuestion);
 $('btn-quiz-exit').addEventListener('click', stopQuiz);
@@ -1362,6 +1655,8 @@ $('btn-quiz-exit').addEventListener('click', stopQuiz);
     buildLesionsUI();
     buildApproachesUI();
     buildToursUI();
+    buildZonesUI();
+    buildDbsUI();
     applyClipFromUI();
     // Initial view: left lateral 3/4 framed on brain core
     camera.position.copy(
@@ -1382,10 +1677,15 @@ $('btn-quiz-exit').addEventListener('click', stopQuiz);
     window.__brainAtlas = {
       meshes, manifest, scene, camera, renderer, controls, selectMesh, flyToMesh, setView, loadMs, optimized,
       structuresContent, findMesh, showLesion, applyApproach, startTour, tourNext, tourPrev, endTour,
-      startQuiz, stopQuiz, nextQuizQuestion, quizPick,
-      getQuizState: () => ({ quizActive, quizScore, quizTotal, quizAnswered, target: quizTarget ? quizTarget.userData.brain : null }),
+      startQuiz, stopQuiz, nextQuizQuestion, quizPick, setQuizCategory,
+      showEntryZone, setDbsVisible, showDbsTarget, toggleMicroscope, setMode,
+      getQuizState: () => ({ quizActive, quizScore, quizTotal, quizAnswered, quizStreak, quizBestStreak, quizCategory, target: quizTarget ? quizTarget.userData.brain : null }),
       getTourState: () => ({ active: !!activeTour, step: tourStep, title: activeTour ? activeTour.title : null }),
-      LESIONS, APPROACHES, TOURS,
+      getLesionState: () => ({ active: activeLesion ? activeLesion.id : null, markers: lesionMarkers.length }),
+      getConeState: () => ({ present: !!approachCone, approachId: approachCone ? approachCone.userData.approachId : null }),
+      getZoneState: () => ({ built: zoneMarkers.length, visible: zoneMarkers.filter((z) => z.mesh.visible).length, dbsBuilt: dbsMarkers.length, dbsVisible }),
+      getMicroscopeState: () => ({ on: microscopeOn, fov: camera.fov }),
+      LESIONS, APPROACHES, TOURS, ENTRY_ZONES, DBS_TARGETS,
     };
   } catch (err) {
     console.error(err);

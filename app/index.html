@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="description" content="Interactive 3D brain anatomy atlas for neurosurgery residents — Neurocamp" />
+  <title>Brain 3D Atlas — Neurocamp</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%23111'/><text x='8' y='12' font-size='10' fill='white' text-anchor='middle' font-family='monospace'>B</text></svg>" />
+  <!-- Courier Prime self-hosted in /fonts (see styles.css @font-face) -->
+</head>
+<body>
+  <div id="app">
+    <header id="topbar">
+      <div class="brand">
+        <strong>BRAIN 3D ATLAS</strong>
+        <span class="brand-sub">Neurocamp · Surgical Anatomy</span>
+      </div>
+      <div class="search-box">
+        <input id="search-input" type="search" placeholder="Search structure… (e.g. insula, MCA, thalamus)" autocomplete="off" />
+        <div id="search-results" class="search-results" hidden></div>
+      </div>
+      <nav id="mode-nav" class="mode-nav" aria-label="Atlas sections">
+        <button type="button" data-mode="anatomy" class="mode-btn active">Anatomy</button>
+        <button type="button" data-mode="lesions" class="mode-btn">Lesions</button>
+        <button type="button" data-mode="approaches" class="mode-btn">Approaches</button>
+        <button type="button" data-mode="tours" class="mode-btn">Tours</button>
+        <button type="button" data-mode="quiz" class="mode-btn">Quiz</button>
+      </nav>
+      <button id="btn-panel" class="btn mobile-only" type="button">Panels</button>
+      <label class="quality-box">Quality
+        <select id="quality-select" aria-label="Render quality">
+          <option value="high">High</option>
+          <option value="balanced" selected>Balanced</option>
+          <option value="fast">Fast</option>
+        </select>
+      </label>
+    </header>
+
+    <main id="stage-wrap">
+      <div id="stage">
+        <div id="canvas-host"></div>
+        <div id="loading" class="loading">
+          <div class="loading-title">Loading brain model…</div>
+          <div class="progress-track"><div id="progress-bar" class="progress-bar"></div></div>
+          <div id="progress-text" class="progress-text">0%</div>
+          <div id="loading-error" class="loading-error" hidden></div>
+        </div>
+        <div id="hover-tip" class="hover-tip" hidden></div>
+        <div id="compass" class="compass" aria-hidden="true" title="Orientation: L Left · R Right · A Anterior · P Posterior · S Superior · I Inferior">
+          <span class="compass-dot"></span>
+          <span class="compass-label" data-axis="px">L</span>
+          <span class="compass-label" data-axis="nx">R</span>
+          <span class="compass-label" data-axis="pz">A</span>
+          <span class="compass-label" data-axis="nz">P</span>
+          <span class="compass-label" data-axis="py">S</span>
+          <span class="compass-label" data-axis="ny">I</span>
+        </div>
+        <div class="tool-bar" role="toolbar" aria-label="Viewer tools">
+          <button type="button" id="btn-rotate" aria-pressed="false">⟳ Rotate</button>
+          <button type="button" id="btn-fullscreen">⛶ Fullscreen</button>
+          <button type="button" id="btn-screenshot">▣ Screenshot</button>
+        </div>
+        <div id="tour-bar" class="tour-bar" hidden>
+          <div class="tour-head">
+            <strong id="tour-title"></strong>
+            <span id="tour-progress" class="muted small"></span>
+            <button type="button" id="btn-tour-exit">Exit tour ✕</button>
+          </div>
+          <div id="tour-step-title" class="tour-step-title"></div>
+          <p id="tour-step-text" class="tour-step-text"></p>
+          <div class="tour-nav">
+            <button type="button" id="btn-tour-prev">← Previous</button>
+            <button type="button" id="btn-tour-next">Next →</button>
+          </div>
+        </div>
+        <div id="quiz-bar" class="quiz-bar" hidden>
+          <div class="tour-head">
+            <strong>Quiz — find the structure</strong>
+            <span id="quiz-score" class="muted small">Score 0 / 0</span>
+            <button type="button" id="btn-quiz-exit">Exit quiz ✕</button>
+          </div>
+          <p class="tour-step-text">Click: <strong id="quiz-target">—</strong></p>
+          <div id="quiz-feedback" class="quiz-feedback"></div>
+          <div class="tour-nav">
+            <button type="button" id="btn-quiz-next">Next question →</button>
+          </div>
+        </div>
+        <div class="view-bar" role="toolbar" aria-label="Standard views">
+          <button type="button" data-view="lateral-left">Lateral L</button>
+          <button type="button" data-view="lateral-right">Lateral R</button>
+          <button type="button" data-view="superior">Superior</button>
+          <button type="button" data-view="inferior">Inferior</button>
+          <button type="button" data-view="anterior">Anterior</button>
+          <button type="button" data-view="posterior">Posterior</button>
+          <button type="button" data-view="medial">Medial</button>
+          <button type="button" id="btn-reset-view">Reset</button>
+        </div>
+      </div>
+
+      <aside id="side" class="side">
+        <div class="sheet-head mobile-only">
+          <span>Controls</span>
+          <button type="button" id="btn-close-sheet">Close ✕</button>
+        </div>
+        <section class="panel" id="info-panel">
+          <h2>Structure</h2>
+          <div id="info-empty" class="muted">Click any structure on the model, or search above. Drag to rotate · Scroll / pinch to zoom · Right-drag to pan.</div>
+          <div id="info-body" hidden>
+            <div id="info-name" class="info-name"></div>
+            <dl class="info-grid">
+              <dt>Category</dt><dd id="info-category"></dd>
+              <dt>Side</dt><dd id="info-side"></dd>
+              <dt>Region</dt><dd id="info-region"></dd>
+            </dl>
+            <div class="info-label">TA2 path</div>
+            <div id="info-ta2" class="info-ta2"></div>
+            <div id="info-content">
+              <div class="info-section" data-field="definition"><div class="info-label">Definition</div><p id="info-definition"></p></div>
+              <div class="info-section" data-field="relations"><div class="info-label">Relations</div><p id="info-relations"></p></div>
+              <div class="info-section" data-field="function"><div class="info-label">Function</div><p id="info-function"></p></div>
+              <div class="info-section" data-field="clinical_pearl"><div class="info-label">Clinical pearl</div><p id="info-clinical"></p></div>
+              <div class="info-section" data-field="surgical_note"><div class="info-label">Surgical note</div><p id="info-surgical"></p></div>
+              <div class="info-section" id="info-lessons-wrap"><div class="info-label">Related lesson</div><div id="info-lessons" class="lesson-links"></div></div>
+              <div class="info-section" id="info-oe-wrap" hidden><div class="info-label">Source</div><div id="info-oe" class="lesson-links"></div></div>
+            </div>
+            <div class="info-actions">
+              <button type="button" id="btn-fly">Fly to (F)</button>
+              <button type="button" id="btn-isolate-one">Isolate</button>
+              <button type="button" id="btn-fade-others">Fade others</button>
+              <button type="button" id="btn-hide-one">Hide</button>
+              <button type="button" id="btn-show-all2">Show all</button>
+              <button type="button" id="btn-clear">Clear (Esc)</button>
+            </div>
+          </div>
+          <label class="check-row">
+            <input type="checkbox" id="chk-labels" />
+            <span>Show labels (visible layers)</span>
+          </label>
+          <div id="label-note" class="muted small"></div>
+        </section>
+
+        <section class="panel mode-panel" id="panel-lesions" hidden>
+          <h2>Lesions</h2>
+          <p class="muted small">Six teaching lesions placed at their typical site. Select one to show its marker and neighboring structures.</p>
+          <div id="lesions-list" class="pick-list"></div>
+          <div id="lesion-detail" hidden>
+            <div id="lesion-name" class="info-name"></div>
+            <div class="info-section"><div class="info-label">Typical location</div><p id="lesion-location"></p></div>
+            <div class="info-section"><div class="info-label">Symptoms by location</div><p id="lesion-symptoms"></p></div>
+            <div class="info-section"><div class="info-label">Classic imaging</div><p id="lesion-imaging"></p></div>
+            <div class="info-section"><div class="info-label">Suitable approach</div><p id="lesion-approach"></p></div>
+            <div class="info-section"><div class="info-label">Board pearl</div><p id="lesion-pearl"></p></div>
+            <div class="info-section"><div class="info-label">Related approach preset</div><div id="lesion-approaches" class="lesson-links"></div></div>
+            <div class="info-section"><div class="info-label">Related lesson</div><div id="lesion-lessons" class="lesson-links"></div></div>
+            <div class="info-actions"><button type="button" id="btn-lesion-clear">Hide lesion</button></div>
+          </div>
+        </section>
+
+        <section class="panel mode-panel" id="panel-approaches" hidden>
+          <h2>Approaches</h2>
+          <p class="muted small">Presets set the camera, layers and highlights. Green = target, red = at risk.</p>
+          <div id="approaches-list" class="pick-list"></div>
+          <div id="approach-detail" hidden>
+            <div id="approach-name" class="info-name"></div>
+            <div class="info-section"><div class="info-label">Indication</div><p id="approach-indication"></p></div>
+            <div class="info-section"><div class="info-label">Corridor</div><p id="approach-corridor"></p></div>
+            <div class="info-section"><div class="info-label">Target / At risk</div><p id="approach-structures"></p></div>
+            <div class="info-section"><div class="info-label">Reachable lesions</div><div id="approach-lesions" class="lesson-links"></div></div>
+            <div class="info-section"><div class="info-label">Related lesson</div><div id="approach-lessons" class="lesson-links"></div></div>
+            <div class="info-actions"><button type="button" id="btn-approach-clear">Clear preset</button></div>
+          </div>
+        </section>
+
+        <section class="panel mode-panel" id="panel-tours" hidden>
+          <h2>Guided tours</h2>
+          <p class="muted small">Step-by-step camera tours through the surgical anatomy sessions.</p>
+          <div id="tours-list" class="pick-list"></div>
+        </section>
+
+        <section class="panel mode-panel" id="panel-quiz" hidden>
+          <h2>Quiz</h2>
+          <p class="muted small">Names are hidden. Find the named structure on the model and click it.</p>
+          <div class="info-actions"><button type="button" id="btn-quiz-start">Start quiz</button></div>
+          <p class="muted small" id="quiz-hint">Tip: use Layers to isolate a system if you get stuck.</p>
+        </section>
+
+        <section class="panel">
+          <h2>Layers</h2>
+          <div class="panel-actions">
+            <button type="button" id="btn-show-all">Show all</button>
+            <button type="button" id="btn-hide-all">Hide all</button>
+          </div>
+          <div id="layers-list" class="layers-list"></div>
+        </section>
+
+        <section class="panel">
+          <h2>Clipping planes</h2>
+          <div class="clip-row">
+            <label><input type="checkbox" id="clip-axial-on" /> Axial (Y)</label>
+            <input type="range" id="clip-axial" min="0" max="100" value="100" />
+          </div>
+          <div class="clip-row">
+            <label><input type="checkbox" id="clip-coronal-on" /> Coronal (Z)</label>
+            <input type="range" id="clip-coronal" min="0" max="100" value="100" />
+          </div>
+          <div class="clip-row">
+            <label><input type="checkbox" id="clip-sagittal-on" /> Sagittal (X)</label>
+            <input type="range" id="clip-sagittal" min="0" max="100" value="100" />
+          </div>
+          <button type="button" id="btn-reset-clip">Reset clipping</button>
+          <p class="muted small">Enable a plane, then move its slider to cut. 100 = no cut.</p>
+        </section>
+      </aside>
+    </main>
+
+    <footer id="footer">
+      <span>Model: Brain Project (itayinbarr/brainproject) — Z-Anatomy / BodyParts3D, CC BY-SA 4.0. Atlas code: Neurocamp.</span>
+      <span id="stats" class="stats"></span>
+    </footer>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

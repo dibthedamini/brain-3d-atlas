@@ -65,3 +65,35 @@ OpenEvidence answers used:
 
 Pre-enrichment backup: `~/workspace/brain-3d/structures-content.pre-oe-2026-11-29.json`.
 Headless test: `tools/test-oe.mjs`.
+
+## Phase 3 (2026-11-29)
+Phase 3 data lives in `src/phase3-data.js` (merged into the Phase 2 collections
+in `main.js` — extended, never replaced):
+
+- **8 new lesions** (14 total): craniopharyngioma, medulloblastoma, colloid cyst,
+  pineal tumor, AVM, pontine cavernoma, Moyamoya (2 markers), metastasis
+  (3 markers). Panels enriched from OpenEvidence Batch 3
+  (`~/workspace/brain-3d/oe-batch3-notes.md`): Q11 tumors
+  (https://www.openevidence.com/ask/5499f8d5-fe4c-4f5a-b854-a7812f7c06e5),
+  Q12 vascular + metastasis
+  (https://www.openevidence.com/ask/b32ebe51-0f55-4180-9b40-9c36c8686995).
+  Each panel carries `oe_url`, rendered as "Source: OpenEvidence"
+  (`lesion-oe-wrap` in index.html + `oeLink()` in main.js).
+- **6 new approaches** (10 total): orbitozygomatic, far lateral, Kawase,
+  presigmoid, supraorbital keyhole, transsphenoidal (EEA) — all 10 approaches
+  render a transparent corridor cone (Phase 2 cones in `PHASE2_CONES`).
+  Panels enriched from Q13 skull-base approaches
+  (https://www.openevidence.com/ask/0042ecb5-8e23-4485-895b-554d94d803d1),
+  `oe_url` rendered in `approach-oe-wrap`.
+- **Tours S2/S4/S5/S6** added (6 tours total, one per Surgical Anatomy session).
+- **Entry Zones mode**: 7 brainstem safe-entry-zone markers (OE Q3).
+- **DBS overlay**: Vim, STN, GPi, ANT (OE Q1/Q4).
+- **Quiz**: category filter + streak counter. **Microscope toggle**: FOV 25 +
+  vignette.
+
+Headless test: `tools/test-phase3.mjs` — PASS, zero console errors
+(counts 14/10/6/7/4/10 cones; Insula + MCA + S1 regression; OE links verified:
+8 lesions + 6 approaches carry `oe_url`). Deployed 2026-11-29 to
+http://206.1.100.15/brain-3d/ and pushed to
+https://github.com/dibthedamini/brain-3d-atlas.
+Deferred (not in Phase 3 scope): CSF-flow animation, MRI slice sync.

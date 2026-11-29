@@ -1,0 +1,5493 @@
+{
+ "meta": {
+  "source": "brain-anatomy-1..6 lessons + taxonomy",
+  "structures": 437,
+  "stats": {
+   "full": 162,
+   "auto": 113,
+   "empty": 162,
+   "core_full": 107,
+   "core_auto": 67,
+   "core_empty": 97
+  }
+ },
+ "byId": {
+  "0": {
+   "lessons": [
+    1
+   ],
+   "definition": "The planum temporale corresponds to the posterior/middle transverse temporal gyri.",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Posterior transverse collateral sulcus",
+   "category": "cortex"
+  },
+  "1": {
+   "lessons": [
+    1
+   ],
+   "definition": "The planum temporale corresponds to the posterior/middle transverse temporal gyri.",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Posterior transverse collateral sulcus",
+   "category": "cortex"
+  },
+  "2": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "CN VIMedial pontomedullaryBrainstem surgery markerAbducens palsyMidline pontine lesion",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Abducens nerve (VI)",
+   "category": "cranial_nerves"
+  },
+  "3": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "CN VIMedial pontomedullaryBrainstem surgery markerAbducens palsyMidline pontine lesion",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Abducens nerve (VI)",
+   "category": "cranial_nerves"
+  },
+  "4": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Accessory nerve (XI)",
+   "category": "cranial_nerves"
+  },
+  "5": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Accessory nerve (XI)",
+   "category": "cranial_nerves"
+  },
+  "6": {
+   "lessons": [
+    5
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Accessory nucleus of oculomotor nerve",
+   "category": "brainstem"
+  },
+  "7": {
+   "lessons": [
+    5
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Accessory nucleus of oculomotor nerve",
+   "category": "brainstem"
+  },
+  "8": {
+   "lessons": [
+    2
+   ],
+   "definition": "SublentiformTemporopontine fibers (Türck bundle); acoustic radiation (MGN ← Heschl gyrus); inferior thalamic peduncle (to amygdala and temporal pole); anterior optic radiation fibers (Meyer loop)AChA",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Acoustic radiation",
+   "category": "tracts"
+  },
+  "9": {
+   "lessons": [
+    2
+   ],
+   "definition": "SublentiformTemporopontine fibers (Türck bundle); acoustic radiation (MGN ← Heschl gyrus); inferior thalamic peduncle (to amygdala and temporal pole); anterior optic radiation fibers (Meyer loop)AChA",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Acoustic radiation",
+   "category": "tracts"
+  },
+  "10": {
+   "lessons": [
+    3
+   ],
+   "definition": "Anterior pituitary in the sella; the pituitary stalk bounds the interpeduncular region anteriorly (with dorsum sellae + Liliequist membrane).",
+   "relations": "Interpeduncular region boundaries (Session 3).",
+   "function": "Endocrine (anterior pituitary).",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Adenohypophysis",
+   "category": "diencephalon"
+  },
+  "11": {
+   "lessons": [
+    1,
+    2
+   ],
+   "definition": "Inferior parietal lobule gyrus wrapping around the end of the superior temporal sulcus.",
+   "relations": "",
+   "function": "Language integration (angular/supramarginal, Session 2).",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Angular gyrus",
+   "category": "cortex"
+  },
+  "12": {
+   "lessons": [
+    1,
+    2
+   ],
+   "definition": "Inferior parietal lobule gyrus wrapping around the end of the superior temporal sulcus.",
+   "relations": "",
+   "function": "Language integration (angular/supramarginal, Session 2).",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Angular gyrus",
+   "category": "cortex"
+  },
+  "13": {
+   "lessons": [
+    4
+   ],
+   "definition": "ACA of the medial surface (ACA dominance, Session 4) and the ICA–MCA–PCA axis.",
+   "relations": "Medial hemispheric surface arterial system (Session 4, Block 6).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Anterior cerebral artery",
+   "category": "arteries"
+  },
+  "14": {
+   "lessons": [
+    4
+   ],
+   "definition": "ACA of the medial surface (ACA dominance, Session 4) and the ICA–MCA–PCA axis.",
+   "relations": "Medial hemispheric surface arterial system (Session 4, Block 6).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Anterior cerebral artery",
+   "category": "arteries"
+  },
+  "15": {
+   "lessons": [
+    2
+   ],
+   "definition": "Interhemispheric commissure listed with the white-matter systems of Session 2.",
+   "relations": "",
+   "function": "Interhemispheric connection.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Anterior commissure",
+   "category": "white_matter"
+  },
+  "16": {
+   "lessons": [
+    4
+   ],
+   "definition": "Communicating segment between the two ACAs (medial-surface ACA system, Session 4).",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Anterior communicating artery",
+   "category": "arteries"
+  },
+  "17": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Anterior division of mandibular nerve",
+   "category": "cranial_nerves"
+  },
+  "18": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Anterior division of mandibular nerve",
+   "category": "cranial_nerves"
+  },
+  "19": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Anterior hypothalamus",
+   "category": "diencephalon"
+  },
+  "20": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Anterior hypothalamus",
+   "category": "diencephalon"
+  },
+  "21": {
+   "lessons": [
+    6
+   ],
+   "definition": "AICA — cerebellar artery related to the CPA and the VII/VIII complex (Session 6).",
+   "relations": "CPA region anatomy and cranial-nerve arrangement (Session 6).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Anterior inferior cerebellar artery",
+   "category": "arteries"
+  },
+  "22": {
+   "lessons": [
+    6
+   ],
+   "definition": "AICA — cerebellar artery related to the CPA and the VII/VIII complex (Session 6).",
+   "relations": "CPA region anatomy and cranial-nerve arrangement (Session 6).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Anterior inferior cerebellar artery",
+   "category": "arteries"
+  },
+  "23": {
+   "lessons": [
+    3,
+    4,
+    5
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Anterior intercavernous sinus",
+   "category": "veins_sinuses"
+  },
+  "24": {
+   "lessons": [
+    2
+   ],
+   "definition": "Anterior limbAnterior thalamic radiation (MD/anterior nuclei ↔ prefrontal, cingulate); frontopontine fibers; caudate–putamen bridgesRecurrent artery of Heubner / ACA perforators (medial lenticulostriates); superior part from MCA lenticulostriates",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Anterior nuclei of thalamus",
+   "category": "diencephalon"
+  },
+  "25": {
+   "lessons": [
+    2
+   ],
+   "definition": "Anterior limbAnterior thalamic radiation (MD/anterior nuclei ↔ prefrontal, cingulate); frontopontine fibers; caudate–putamen bridgesRecurrent artery of Heubner / ACA perforators (medial lenticulostriates); superior part from MCA lenticulostriates",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Anterior nuclei of thalamus",
+   "category": "diencephalon"
+  },
+  "26": {
+   "lessons": [
+    1
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Anterior occipital sulcus",
+   "category": "cortex"
+  },
+  "27": {
+   "lessons": [
+    1
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Anterior occipital sulcus",
+   "category": "cortex"
+  },
+  "28": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Anterior quadrangular lobule",
+   "category": "cerebellum"
+  },
+  "29": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Anterior quadrangular lobule",
+   "category": "cerebellum"
+  },
+  "30": {
+   "lessons": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Anterior spinal artery",
+   "category": "arteries"
+  },
+  "31": {
+   "lessons": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Anterior spinal artery",
+   "category": "arteries"
+  },
+  "32": {
+   "lessons": [
+    2
+   ],
+   "definition": "Anterior limbAnterior thalamic radiation (MD/anterior nuclei ↔ prefrontal, cingulate); frontopontine fibers; caudate–putamen bridgesRecurrent artery of Heubner / ACA perforators (medial lenticulostriates); superior part from MCA lenticulostriates",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Anterior thalamic radiation",
+   "category": "tracts"
+  },
+  "33": {
+   "lessons": [
+    2
+   ],
+   "definition": "Anterior limbAnterior thalamic radiation (MD/anterior nuclei ↔ prefrontal, cingulate); frontopontine fibers; caudate–putamen bridgesRecurrent artery of Heubner / ACA perforators (medial lenticulostriates); superior part from MCA lenticulostriates",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Anterior thalamic radiation",
+   "category": "tracts"
+  },
+  "34": {
+   "lessons": [
+    5
+   ],
+   "definition": "Cerebral aqueduct connecting the third and fourth ventricles (posterior-fossa CSF pathway, Session 5).",
+   "relations": "",
+   "function": "CSF pathway.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Aqueduct of midbrain",
+   "category": "brainstem"
+  },
+  "35": {
+   "lessons": [
+    2
+   ],
+   "definition": "White-matter association tract (Session 2 white-matter systems).",
+   "relations": "",
+   "function": "Language network connection (frontal–temporal).",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Arcuate fasciculus",
+   "category": "tracts"
+  },
+  "36": {
+   "lessons": [
+    2
+   ],
+   "definition": "White-matter association tract (Session 2 white-matter systems).",
+   "relations": "",
+   "function": "Language network connection (frontal–temporal).",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Arcuate fasciculus",
+   "category": "tracts"
+  },
+  "37": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "Vertebrobasilar trunk of the posterior fossa arterial system (Sessions 5–6).",
+   "relations": "Posterior fossa triad: vertebral / basilar / cerebellar arteries (Session 5).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Basilar artery",
+   "category": "arteries"
+  },
+  "38": {
+   "lessons": [
+    3,
+    4,
+    5
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Basilar venous plexus",
+   "category": "veins_sinuses"
+  },
+  "39": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Basolateral complex",
+   "category": "deep_grey"
+  },
+  "40": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Basolateral complex",
+   "category": "deep_grey"
+  },
+  "41": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Biventral lobule",
+   "category": "cerebellum"
+  },
+  "42": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Biventral lobule",
+   "category": "cerebellum"
+  },
+  "43": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Buccal nerve",
+   "category": "cranial_nerves"
+  },
+  "44": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Buccal nerve",
+   "category": "cranial_nerves"
+  },
+  "45": {
+   "lessons": [
+    1,
+    4
+   ],
+   "definition": "Medial occipital sulcus; continuous in about 92% of cases (Session 1 board fact).",
+   "relations": "Optic radiation terminates on its banks (Session 2).",
+   "function": "Primary visual cortex banks.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Calcarine sulcus",
+   "category": "cortex"
+  },
+  "46": {
+   "lessons": [
+    1,
+    4
+   ],
+   "definition": "Medial occipital sulcus; continuous in about 92% of cases (Session 1 board fact).",
+   "relations": "Optic radiation terminates on its banks (Session 2).",
+   "function": "Primary visual cortex banks.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Calcarine sulcus",
+   "category": "cortex"
+  },
+  "47": {
+   "lessons": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "definition": "Pericallosal dominance > callosomarginal variation",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Callosomarginal artery",
+   "category": "arteries"
+  },
+  "48": {
+   "lessons": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "definition": "Pericallosal dominance > callosomarginal variation",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Callosomarginal artery",
+   "category": "arteries"
+  },
+  "49": {
+   "lessons": [
+    1,
+    2
+   ],
+   "definition": "Basal-ganglia nucleus arching around the lateral ventricle; head forms the lateral wall of the frontal horn.",
+   "relations": "The caudate nucleus extends above the superior limit of the insula; imaged above the sylvian triangle (Session 3).",
+   "function": "Basal ganglia component of the central core.",
+   "clinical_pearl": "Sylvian trifurcation marks the anterior limit of the basal ganglia and the frontal horn location.",
+   "surgical_note": "",
+   "label": "Caudate nucleus",
+   "category": "deep_grey"
+  },
+  "50": {
+   "lessons": [
+    1,
+    2
+   ],
+   "definition": "Basal-ganglia nucleus arching around the lateral ventricle; head forms the lateral wall of the frontal horn.",
+   "relations": "The caudate nucleus extends above the superior limit of the insula; imaged above the sylvian triangle (Session 3).",
+   "function": "Basal ganglia component of the central core.",
+   "clinical_pearl": "Sylvian trifurcation marks the anterior limit of the basal ganglia and the frontal horn location.",
+   "surgical_note": "",
+   "label": "Caudate nucleus",
+   "category": "deep_grey"
+  },
+  "51": {
+   "lessons": [
+    3
+   ],
+   "definition": "Cavernous sinus system receiving the superficial sylvian vein via the sphenoparietal sinus (Session 3).",
+   "relations": "Superficial sylvian vein → sphenoparietal sinus → cavernous sinus → inferior petrosal/basilar sinuses.",
+   "function": "",
+   "clinical_pearl": "The superficial sylvian vein drains to the cavernous sinus system via the sphenoparietal sinus (board fact).",
+   "surgical_note": "",
+   "label": "Cavernous sinus",
+   "category": "veins_sinuses"
+  },
+  "52": {
+   "lessons": [
+    3
+   ],
+   "definition": "Cavernous sinus system receiving the superficial sylvian vein via the sphenoparietal sinus (Session 3).",
+   "relations": "Superficial sylvian vein → sphenoparietal sinus → cavernous sinus → inferior petrosal/basilar sinuses.",
+   "function": "",
+   "clinical_pearl": "The superficial sylvian vein drains to the cavernous sinus system via the sphenoparietal sinus (board fact).",
+   "surgical_note": "",
+   "label": "Cavernous sinus",
+   "category": "veins_sinuses"
+  },
+  "53": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "Superior vermis (central lobule, culmen)",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Central lobule",
+   "category": "cerebellum"
+  },
+  "54": {
+   "lessons": [
+    2
+   ],
+   "definition": "The subcentral gyrus explains the apparent interruption of the central sulcus at the Sylvian fissure.",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Central nucleus",
+   "category": "deep_grey"
+  },
+  "55": {
+   "lessons": [
+    2
+   ],
+   "definition": "The subcentral gyrus explains the apparent interruption of the central sulcus at the Sylvian fissure.",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Central nucleus",
+   "category": "deep_grey"
+  },
+  "56": {
+   "lessons": [
+    1
+   ],
+   "definition": "Runs from medial to lateral, from superior to inferior, and from posterior to anterior; separates motor and sensory cortex.",
+   "relations": "Frontal lobe posterior border; parietal lobe anterior border. Usually does not reach the sylvian fissure because of the subcentral gyrus (pli de passage frontopariétal inférieur).",
+   "function": "Separates primary motor cortex (precentral) from primary somatosensory cortex (postcentral).",
+   "clinical_pearl": "Continuous in about 92% of cases (lesson board fact).",
+   "surgical_note": "Rolandic surgery landmark; the omega-shaped hand knob marks the hand motor cortex (Omega sign = most reliable MRI marker).",
+   "label": "Central sulcus",
+   "category": "cortex"
+  },
+  "57": {
+   "lessons": [
+    1
+   ],
+   "definition": "Runs from medial to lateral, from superior to inferior, and from posterior to anterior; separates motor and sensory cortex.",
+   "relations": "Frontal lobe posterior border; parietal lobe anterior border. Usually does not reach the sylvian fissure because of the subcentral gyrus (pli de passage frontopariétal inférieur).",
+   "function": "Separates primary motor cortex (precentral) from primary somatosensory cortex (postcentral).",
+   "clinical_pearl": "Continuous in about 92% of cases (lesson board fact).",
+   "surgical_note": "Rolandic surgery landmark; the omega-shaped hand knob marks the hand motor cortex (Omega sign = most reliable MRI marker).",
+   "label": "Central sulcus",
+   "category": "cortex"
+  },
+  "58": {
+   "lessons": [
+    3
+   ],
+   "definition": "Choroid plexus of the ventricular group; superior/inferior choroidal veins drain the ventricular CSF system (Session 3).",
+   "relations": "Choroidal fissure dissection risks the choroidal vessels (Session 2).",
+   "function": "CSF production.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Choroid plexus",
+   "category": "ventricles"
+  },
+  "59": {
+   "lessons": [
+    3
+   ],
+   "definition": "Choroid plexus of the ventricular group; superior/inferior choroidal veins drain the ventricular CSF system (Session 3).",
+   "relations": "Choroidal fissure dissection risks the choroidal vessels (Session 2).",
+   "function": "CSF production.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Choroid plexus",
+   "category": "ventricles"
+  },
+  "60": {
+   "lessons": [
+    1,
+    4
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Cingulate gyrus (Posteroventral part)",
+   "category": "cortex"
+  },
+  "61": {
+   "lessons": [
+    1,
+    4
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Cingulate gyrus (Posteroventral part)",
+   "category": "cortex"
+  },
+  "62": {
+   "lessons": [
+    1,
+    4
+   ],
+   "definition": "Middle layer: cingulate gyrus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Cingulate gyrus and sulcus (Middle anterior part)",
+   "category": "cortex"
+  },
+  "63": {
+   "lessons": [
+    1,
+    4
+   ],
+   "definition": "Middle layer: cingulate gyrus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Cingulate gyrus and sulcus (Middle anterior part)",
+   "category": "cortex"
+  },
+  "64": {
+   "lessons": [
+    1,
+    4
+   ],
+   "definition": "Middle layer: cingulate gyrus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Cingulate gyrus and sulcus (Middle posterior part)",
+   "category": "cortex"
+  },
+  "65": {
+   "lessons": [
+    1,
+    4
+   ],
+   "definition": "Middle layer: cingulate gyrus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Cingulate gyrus and sulcus (Middle posterior part)",
+   "category": "cortex"
+  },
+  "66": {
+   "lessons": [
+    1,
+    4
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Cingulate gyrus and sulcus (Posterior dorsal part)",
+   "category": "cortex"
+  },
+  "67": {
+   "lessons": [
+    1,
+    4
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Cingulate gyrus and sulcus (Posterior dorsal part)",
+   "category": "cortex"
+  },
+  "68": {
+   "lessons": [
+    1,
+    4
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Cingulate sulcus (Marginal part)",
+   "category": "cortex"
+  },
+  "69": {
+   "lessons": [
+    1,
+    4
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Cingulate sulcus (Marginal part)",
+   "category": "cortex"
+  },
+  "70": {
+   "lessons": [
+    1,
+    3
+   ],
+   "definition": "Circular (limiting) sulcus bounding the insula.",
+   "relations": "M2 ends and M3 begins at the circular sulcus of the insula.",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "M2 (insular) courses from limen insulae to the circular sulci within the sylvian cistern.",
+   "label": "Circular sulcus of insula",
+   "category": "cortex"
+  },
+  "71": {
+   "lessons": [
+    1,
+    3
+   ],
+   "definition": "Circular (limiting) sulcus bounding the insula.",
+   "relations": "M2 ends and M3 begins at the circular sulcus of the insula.",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "M2 (insular) courses from limen insulae to the circular sulci within the sylvian cistern.",
+   "label": "Circular sulcus of insula",
+   "category": "cortex"
+  },
+  "72": {
+   "lessons": [
+    3
+   ],
+   "definition": "Basal temporal–occipital sulcus; continuous in 100% of cases (Session 1 board fact).",
+   "relations": "Forms the collateral eminence in the floor of the temporal horn and the atrial trigone; separates fusiform (lateral) from parahippocampal (medial) gyri.",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Collateral sulcus",
+   "category": "cortex"
+  },
+  "73": {
+   "lessons": [
+    3
+   ],
+   "definition": "Basal temporal–occipital sulcus; continuous in 100% of cases (Session 1 board fact).",
+   "relations": "Forms the collateral eminence in the floor of the temporal horn and the atrial trigone; separates fusiform (lateral) from parahippocampal (medial) gyri.",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Collateral sulcus",
+   "category": "cortex"
+  },
+  "74": {
+   "lessons": [
+    2
+   ],
+   "definition": "Segments: rostrum, genu, body, splenium.",
+   "relations": "Forceps minor — frontal interhemispheric connection; forceps major — occipital interhemispheric connection; tapetum — roof/lateral wall of the ventricle.",
+   "function": "Interhemispheric commissural fibers; forms the roof of all parts of the lateral ventricle (Session 1).",
+   "clinical_pearl": "The tapetum is a callosal fiber system, not the optic radiation (misconception point).",
+   "surgical_note": "",
+   "label": "Corpus callosum",
+   "category": "white_matter"
+  },
+  "75": {
+   "lessons": [
+    2
+   ],
+   "definition": "GenuCorticobulbar fibers (face, tongue, pharynx); origin of superior thalamic peduncle fibersLateral lenticulostriates; inferior genu from ICA perforators, sometimes AChA",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Corticobulbar tract",
+   "category": "tracts"
+  },
+  "76": {
+   "lessons": [
+    2
+   ],
+   "definition": "GenuCorticobulbar fibers (face, tongue, pharynx); origin of superior thalamic peduncle fibersLateral lenticulostriates; inferior genu from ICA perforators, sometimes AChA",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Corticobulbar tract",
+   "category": "tracts"
+  },
+  "77": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Corticomedial group",
+   "category": "deep_grey"
+  },
+  "78": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Corticomedial group",
+   "category": "deep_grey"
+  },
+  "79": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Corticopontine tract (frontal)",
+   "category": "tracts"
+  },
+  "80": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Corticopontine tract (frontal)",
+   "category": "tracts"
+  },
+  "81": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Corticopontine tract (occipital)",
+   "category": "tracts"
+  },
+  "82": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Corticopontine tract (occipital)",
+   "category": "tracts"
+  },
+  "83": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Corticopontine tract (parietal)",
+   "category": "tracts"
+  },
+  "84": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Corticopontine tract (parietal)",
+   "category": "tracts"
+  },
+  "85": {
+   "lessons": [
+    2
+   ],
+   "definition": "Corticospinal projection tract through the internal capsule (Session 2 fiber organization).",
+   "relations": "Posterior limb of the internal capsule: thalamus ↔ posterior lentiform.",
+   "function": "Voluntary motor output.",
+   "clinical_pearl": "Posterior insula surgery threatens the corticospinal tract / internal capsule.",
+   "surgical_note": "",
+   "label": "Corticospinal tract",
+   "category": "tracts"
+  },
+  "86": {
+   "lessons": [
+    2
+   ],
+   "definition": "Corticospinal projection tract through the internal capsule (Session 2 fiber organization).",
+   "relations": "Posterior limb of the internal capsule: thalamus ↔ posterior lentiform.",
+   "function": "Voluntary motor output.",
+   "clinical_pearl": "Posterior insula surgery threatens the corticospinal tract / internal capsule.",
+   "surgical_note": "",
+   "label": "Corticospinal tract",
+   "category": "tracts"
+  },
+  "87": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Corticostriatal tract (anterior)",
+   "category": "tracts"
+  },
+  "88": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Corticostriatal tract (anterior)",
+   "category": "tracts"
+  },
+  "89": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Corticostriatal tract (posterior)",
+   "category": "tracts"
+  },
+  "90": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Corticostriatal tract (posterior)",
+   "category": "tracts"
+  },
+  "91": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Corticostriatal tract (superior)",
+   "category": "tracts"
+  },
+  "92": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Corticostriatal tract (superior)",
+   "category": "tracts"
+  },
+  "93": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "Superior vermis (central lobule, culmen)",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Culmen",
+   "category": "cerebellum"
+  },
+  "94": {
+   "lessons": [
+    4
+   ],
+   "definition": "Medial occipital cortex above the calcarine sulcus.",
+   "relations": "Calcarine sulcus system (Session 4).",
+   "function": "Visual processing (occipital lobe).",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Cuneus",
+   "category": "cortex"
+  },
+  "95": {
+   "lessons": [
+    4
+   ],
+   "definition": "Medial occipital cortex above the calcarine sulcus.",
+   "relations": "Calcarine sulcus system (Session 4).",
+   "function": "Visual processing (occipital lobe).",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Cuneus",
+   "category": "cortex"
+  },
+  "96": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Declive",
+   "category": "cerebellum"
+  },
+  "97": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Dentatorubrothalamic tract",
+   "category": "tracts"
+  },
+  "98": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Dentatorubrothalamic tract",
+   "category": "tracts"
+  },
+  "99": {
+   "lessons": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "definition": "SCA s1 anterior pontomesencephalicArises from the distal basilar artery 2 to 3 mm below the bifurcation and courses below CN III along the anterolateral midbrainBasilar apex and SCA aneurysms; CN III at risk. If the SCA arises from P1, it can lie above CN III [2][11]",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Distal lateral striate branches",
+   "category": "arteries"
+  },
+  "100": {
+   "lessons": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "definition": "SCA s1 anterior pontomesencephalicArises from the distal basilar artery 2 to 3 mm below the bifurcation and courses below CN III along the anterolateral midbrainBasilar apex and SCA aneurysms; CN III at risk. If the SCA arises from P1, it can lie above CN III [2][11]",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Distal lateral striate branches",
+   "category": "arteries"
+  },
+  "101": {
+   "lessons": [
+    6
+   ],
+   "definition": "Facial nerve of the CPA / IAC complex (Session 6: cranial-nerve arrangement in the CPA and IAC fundus).",
+   "relations": "AICA loop relation in the CPA (Session 6).",
+   "function": "Facial movement.",
+   "clinical_pearl": "",
+   "surgical_note": "Retrosigmoid corridor structures at risk: VII/VIII, AICA, sigmoid sinus (taxonomy).",
+   "label": "Facial nerve (VII)",
+   "category": "cranial_nerves"
+  },
+  "102": {
+   "lessons": [
+    6
+   ],
+   "definition": "Facial nerve of the CPA / IAC complex (Session 6: cranial-nerve arrangement in the CPA and IAC fundus).",
+   "relations": "AICA loop relation in the CPA (Session 6).",
+   "function": "Facial movement.",
+   "clinical_pearl": "",
+   "surgical_note": "Retrosigmoid corridor structures at risk: VII/VIII, AICA, sigmoid sinus (taxonomy).",
+   "label": "Facial nerve (VII)",
+   "category": "cranial_nerves"
+  },
+  "103": {
+   "lessons": [
+    4
+   ],
+   "definition": "Falx of the medial hemispheric surface layers (Session 4).",
+   "relations": "Interhemispheric corridor: falx → ACA, corpus callosum (taxonomy).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "Interhemispheric structures at risk: bridging veins, SSS (taxonomy).",
+   "label": "Falx cerebri",
+   "category": "meninges_dura"
+  },
+  "104": {
+   "lessons": [
+    6
+   ],
+   "definition": "Flocculus at the CPA / Luschka region (Session 6 CPA anatomy).",
+   "relations": "CPA boundaries and VII/VIII arrangement (Session 6).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Flocculus",
+   "category": "cerebellum"
+  },
+  "105": {
+   "lessons": [
+    6
+   ],
+   "definition": "Flocculus at the CPA / Luschka region (Session 6 CPA anatomy).",
+   "relations": "CPA boundaries and VII/VIII arrangement (Session 6).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Flocculus",
+   "category": "cerebellum"
+  },
+  "106": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Folium of vermis",
+   "category": "cerebellum"
+  },
+  "107": {
+   "lessons": [
+    2
+   ],
+   "definition": "Fornix system of the limbic circuit (Session 2).",
+   "relations": "Foramen of Monro lies between fornix and thalamus (abstraction table).",
+   "function": "Limbic memory circuitry.",
+   "clinical_pearl": "Foramen of Monro surgery risks memory deficit (table: memory deficit).",
+   "surgical_note": "",
+   "label": "Fornix",
+   "category": "white_matter"
+  },
+  "108": {
+   "lessons": [
+    2
+   ],
+   "definition": "Fornix system of the limbic circuit (Session 2).",
+   "relations": "Foramen of Monro lies between fornix and thalamus (abstraction table).",
+   "function": "Limbic memory circuitry.",
+   "clinical_pearl": "Foramen of Monro surgery risks memory deficit (table: memory deficit).",
+   "surgical_note": "",
+   "label": "Fornix",
+   "category": "white_matter"
+  },
+  "109": {
+   "lessons": [
+    5
+   ],
+   "definition": "Posterior-fossa ventricle between brainstem and cerebellum (Session 5: cerebellum + fourth ventricle architecture).",
+   "relations": "Posterior fossa: occipital bone → brainstem → cerebellum → fourth ventricle (Session 5 block).",
+   "function": "CSF cavity of the posterior fossa.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Fourth ventricle",
+   "category": "ventricles"
+  },
+  "110": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Frontal aslant tract",
+   "category": "tracts"
+  },
+  "111": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Frontal aslant tract",
+   "category": "tracts"
+  },
+  "112": {
+   "lessons": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Frontal branches of callosomarginal artery",
+   "category": "arteries"
+  },
+  "113": {
+   "lessons": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Frontal branches of callosomarginal artery",
+   "category": "arteries"
+  },
+  "114": {
+   "lessons": [
+    2
+   ],
+   "definition": "External segment of the globus pallidus (lentiform nucleus).",
+   "relations": "Part of the basal ganglia complex deep to the insula (Session 2).",
+   "function": "Basal ganglia output circuitry.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Globus pallidus external",
+   "category": "deep_grey"
+  },
+  "115": {
+   "lessons": [
+    2
+   ],
+   "definition": "External segment of the globus pallidus (lentiform nucleus).",
+   "relations": "Part of the basal ganglia complex deep to the insula (Session 2).",
+   "function": "Basal ganglia output circuitry.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Globus pallidus external",
+   "category": "deep_grey"
+  },
+  "116": {
+   "lessons": [
+    2
+   ],
+   "definition": "Internal segment of the globus pallidus (lentiform nucleus).",
+   "relations": "Part of the basal ganglia complex deep to the insula (Session 2).",
+   "function": "Basal ganglia output circuitry.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Globus pallidus internal",
+   "category": "deep_grey"
+  },
+  "117": {
+   "lessons": [
+    2
+   ],
+   "definition": "Internal segment of the globus pallidus (lentiform nucleus).",
+   "relations": "Part of the basal ganglia complex deep to the insula (Session 2).",
+   "function": "Basal ganglia output circuitry.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Globus pallidus internal",
+   "category": "deep_grey"
+  },
+  "118": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Gracile lobule",
+   "category": "cerebellum"
+  },
+  "119": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Gracile lobule",
+   "category": "cerebellum"
+  },
+  "120": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Habenula",
+   "category": "diencephalon"
+  },
+  "121": {
+   "lessons": [
+    2
+   ],
+   "definition": "Hippocampal commissure (psalterium)",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Hippocampal commissure",
+   "category": "white_matter"
+  },
+  "122": {
+   "lessons": [
+    2
+   ],
+   "definition": "Medial temporal limbic structure in the floor of the temporal horn.",
+   "relations": "Choroidal fissure is the medial temporal-horn safe ventricular opening (table).",
+   "function": "Memory (limbic).",
+   "clinical_pearl": "",
+   "surgical_note": "Choroidal fissure dissection risks the choroidal vessels and hippocampal structures.",
+   "label": "Hippocampus",
+   "category": "cortex"
+  },
+  "123": {
+   "lessons": [
+    2
+   ],
+   "definition": "Medial temporal limbic structure in the floor of the temporal horn.",
+   "relations": "Choroidal fissure is the medial temporal-horn safe ventricular opening (table).",
+   "function": "Memory (limbic).",
+   "clinical_pearl": "",
+   "surgical_note": "Choroidal fissure dissection risks the choroidal vessels and hippocampal structures.",
+   "label": "Hippocampus",
+   "category": "cortex"
+  },
+  "124": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "CN XIIPreolivary sulcusHypoglossal palsy",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Hypoglossal nerve (XII)",
+   "category": "cranial_nerves"
+  },
+  "125": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "CN XIIPreolivary sulcusHypoglossal palsy",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Hypoglossal nerve (XII)",
+   "category": "cranial_nerves"
+  },
+  "126": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Inferior alveolar nerve",
+   "category": "cranial_nerves"
+  },
+  "127": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Inferior alveolar nerve",
+   "category": "cranial_nerves"
+  },
+  "128": {
+   "lessons": [
+    2,
+    5,
+    6
+   ],
+   "definition": "Cerebellar peduncles: superior / middle / inferior",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Inferior cerebellar peduncle",
+   "category": "tracts"
+  },
+  "129": {
+   "lessons": [
+    2,
+    5,
+    6
+   ],
+   "definition": "Cerebellar peduncles: superior / middle / inferior",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Inferior cerebellar peduncle",
+   "category": "tracts"
+  },
+  "130": {
+   "lessons": [
+    5
+   ],
+   "definition": "CN IV exits from the inferior colliculus (dorsal exit)",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Inferior colliculus",
+   "category": "brainstem"
+  },
+  "131": {
+   "lessons": [
+    5
+   ],
+   "definition": "CN IV exits from the inferior colliculus (dorsal exit)",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Inferior colliculus",
+   "category": "brainstem"
+  },
+  "132": {
+   "lessons": [
+    2
+   ],
+   "definition": "IFOF — white-matter association tract (Session 2 white-matter systems).",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Inferior fronto-occipital fasciculus",
+   "category": "tracts"
+  },
+  "133": {
+   "lessons": [
+    2
+   ],
+   "definition": "IFOF — white-matter association tract (Session 2 white-matter systems).",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Inferior fronto-occipital fasciculus",
+   "category": "tracts"
+  },
+  "134": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Inferior longitudinal fasciculus",
+   "category": "tracts"
+  },
+  "135": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Inferior longitudinal fasciculus",
+   "category": "tracts"
+  },
+  "136": {
+   "lessons": [
+    1
+   ],
+   "definition": "The lateral occipital sulcus divides it into the superior occipital gyrus and the inferior occipital gyrus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Inferior occipital gyrus and sulcus",
+   "category": "cortex"
+  },
+  "137": {
+   "lessons": [
+    1
+   ],
+   "definition": "The lateral occipital sulcus divides it into the superior occipital gyrus and the inferior occipital gyrus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Inferior occipital gyrus and sulcus",
+   "category": "cortex"
+  },
+  "138": {
+   "lessons": [
+    3,
+    4,
+    5
+   ],
+   "definition": "Sphenoparietal sinus → cavernous sinus → inferior petrosal/basilar sinuses",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Inferior petrosal sinus",
+   "category": "veins_sinuses"
+  },
+  "139": {
+   "lessons": [
+    3,
+    4,
+    5
+   ],
+   "definition": "Sphenoparietal sinus → cavernous sinus → inferior petrosal/basilar sinuses",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Inferior petrosal sinus",
+   "category": "veins_sinuses"
+  },
+  "140": {
+   "lessons": [
+    3,
+    4,
+    5
+   ],
+   "definition": "Inferior frontal veins divide into superficial sagittal vs deep Sylvian drainage pathways",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Inferior sagittal sinus",
+   "category": "veins_sinuses"
+  },
+  "141": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Inferior semilunar lobule",
+   "category": "cerebellum"
+  },
+  "142": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Inferior semilunar lobule",
+   "category": "cerebellum"
+  },
+  "143": {
+   "lessons": [
+    1
+   ],
+   "definition": "Inferior temporal gyrus occupying both the lateral and basal surfaces.",
+   "relations": "Basal sequence lateral→medial: inferior temporal gyrus → occipitotemporal sulcus → fusiform gyrus → collateral sulcus → parahippocampal gyrus (Session 3).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Inferior temporal gyrus",
+   "category": "cortex"
+  },
+  "144": {
+   "lessons": [
+    1
+   ],
+   "definition": "Inferior temporal gyrus occupying both the lateral and basal surfaces.",
+   "relations": "Basal sequence lateral→medial: inferior temporal gyrus → occipitotemporal sulcus → fusiform gyrus → collateral sulcus → parahippocampal gyrus (Session 3).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Inferior temporal gyrus",
+   "category": "cortex"
+  },
+  "145": {
+   "lessons": [
+    1,
+    2
+   ],
+   "definition": "Insular cortex: insular pole, short gyri (3 to 5 anteriorly), long gyri posteriorly, central sulcus of the insula, circular sulcus.",
+   "relations": "Deep relations: extreme capsule, claustrum, external capsule, putamen, internal capsule, thalamus. The insula is the cortical covering of the central core.",
+   "function": "Outer surface of the central core (claustrum, capsules, basal ganglia, thalamus).",
+   "clinical_pearl": "Insula = the lid over the central core (memory layer). The central sulcus of the insula is parallel to the central sulcus of the brain.",
+   "surgical_note": "Pars triangularis/opercularis cover the anterior insula; precentral/postcentral opercula cover the posterior insula. Deep Sylvian dissection endangers the lenticulostriate perforators.",
+   "label": "Insula (Subcentral gyrus and ant. and post. sulci)",
+   "category": "cortex"
+  },
+  "146": {
+   "lessons": [
+    1,
+    2
+   ],
+   "definition": "Insular cortex: insular pole, short gyri (3 to 5 anteriorly), long gyri posteriorly, central sulcus of the insula, circular sulcus.",
+   "relations": "Deep relations: extreme capsule, claustrum, external capsule, putamen, internal capsule, thalamus. The insula is the cortical covering of the central core.",
+   "function": "Outer surface of the central core (claustrum, capsules, basal ganglia, thalamus).",
+   "clinical_pearl": "Insula = the lid over the central core (memory layer). The central sulcus of the insula is parallel to the central sulcus of the brain.",
+   "surgical_note": "Pars triangularis/opercularis cover the anterior insula; precentral/postcentral opercula cover the posterior insula. Deep Sylvian dissection endangers the lenticulostriate perforators.",
+   "label": "Insula (Subcentral gyrus and ant. and post. sulci)",
+   "category": "cortex"
+  },
+  "147": {
+   "lessons": [
+    3
+   ],
+   "definition": "M2 (insular) segment branches over the insula.",
+   "relations": "M2 is entirely insular and confined within the sylvian cistern compartments.",
+   "function": "",
+   "clinical_pearl": "M2 is entirely insular (board fact).",
+   "surgical_note": "",
+   "label": "Insular branches of middle cerebral artery (M2)",
+   "category": "arteries"
+  },
+  "148": {
+   "lessons": [
+    3
+   ],
+   "definition": "M2 (insular) segment branches over the insula.",
+   "relations": "M2 is entirely insular and confined within the sylvian cistern compartments.",
+   "function": "",
+   "clinical_pearl": "M2 is entirely insular (board fact).",
+   "surgical_note": "",
+   "label": "Insular branches of middle cerebral artery (M2-segment)",
+   "category": "arteries"
+  },
+  "149": {
+   "lessons": [
+    3,
+    4
+   ],
+   "definition": "ICA of the ICA–MCA–PCA basal axis (Session 4); bifurcates into ACA and MCA at the anterior perforated substance region.",
+   "relations": "Entry of perforators at the APS: ICA / MCA / ACA perforators and the anterior choroidal artery, targeting basal ganglia, internal capsule and anterior thalamus.",
+   "function": "",
+   "clinical_pearl": "The APS is the landmark for tracing the ICA bifurcation via the olfactory tract.",
+   "surgical_note": "Sylvian stem communicates with the carotid/chiasmatic/olfactory cisterns (Session 1).",
+   "label": "Internal carotid artery",
+   "category": "arteries"
+  },
+  "150": {
+   "lessons": [
+    3,
+    4
+   ],
+   "definition": "ICA of the ICA–MCA–PCA basal axis (Session 4); bifurcates into ACA and MCA at the anterior perforated substance region.",
+   "relations": "Entry of perforators at the APS: ICA / MCA / ACA perforators and the anterior choroidal artery, targeting basal ganglia, internal capsule and anterior thalamus.",
+   "function": "",
+   "clinical_pearl": "The APS is the landmark for tracing the ICA bifurcation via the olfactory tract.",
+   "surgical_note": "Sylvian stem communicates with the carotid/chiasmatic/olfactory cisterns (Session 1).",
+   "label": "Internal carotid artery",
+   "category": "arteries"
+  },
+  "151": {
+   "lessons": [
+    3
+   ],
+   "definition": "Interpeduncular region: lateral oculomotor nerves + apex of uncus; anterior dorsum sellae + Liliequist membrane + pituitary stalk; superior tuber cinereum + mammillary bodies; posterior cerebral peduncles; inferior prepontine cistern.",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "Operative domain: access to the interpeduncular fossa (Session 3).",
+   "label": "Interpeduncular fossa",
+   "category": "brainstem"
+  },
+  "152": {
+   "lessons": [
+    3
+   ],
+   "definition": "Interpeduncular region: lateral oculomotor nerves + apex of uncus; anterior dorsum sellae + Liliequist membrane + pituitary stalk; superior tuber cinereum + mammillary bodies; posterior cerebral peduncles; inferior prepontine cistern.",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "Operative domain: access to the interpeduncular fossa (Session 3).",
+   "label": "Interpeduncular fossa",
+   "category": "brainstem"
+  },
+  "153": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Intralaminar and lateral posterior nuclei",
+   "category": "diencephalon"
+  },
+  "154": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Intralaminar and lateral posterior nuclei",
+   "category": "diencephalon"
+  },
+  "155": {
+   "lessons": [
+    1
+   ],
+   "definition": "Anterior horizontal ramus of the lateral (sylvian) fissure.",
+   "relations": "Divides the inferior frontal gyrus; the sylvian trifurcation corresponds deep to the pars triangularis apex to the anterior limiting sulcus of the insula.",
+   "function": "",
+   "clinical_pearl": "The pterion overlies the sylvian trifurcation / anterior limit of the insula.",
+   "surgical_note": "",
+   "label": "Lat Fis-ant-Horizont",
+   "category": "cortex"
+  },
+  "156": {
+   "lessons": [
+    1
+   ],
+   "definition": "Anterior horizontal ramus of the lateral (sylvian) fissure.",
+   "relations": "Divides the inferior frontal gyrus; the sylvian trifurcation corresponds deep to the pars triangularis apex to the anterior limiting sulcus of the insula.",
+   "function": "",
+   "clinical_pearl": "The pterion overlies the sylvian trifurcation / anterior limit of the insula.",
+   "surgical_note": "",
+   "label": "Lat Fis-ant-Horizont",
+   "category": "cortex"
+  },
+  "157": {
+   "lessons": [
+    1
+   ],
+   "definition": "Anterior ascending ramus of the lateral (sylvian) fissure.",
+   "relations": "Divides the inferior frontal gyrus together with the anterior horizontal ramus.",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Lat Fis-ant-Vertical",
+   "category": "cortex"
+  },
+  "158": {
+   "lessons": [
+    1
+   ],
+   "definition": "Anterior ascending ramus of the lateral (sylvian) fissure.",
+   "relations": "Divides the inferior frontal gyrus together with the anterior horizontal ramus.",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Lat Fis-ant-Vertical",
+   "category": "cortex"
+  },
+  "159": {
+   "lessons": [
+    1
+   ],
+   "definition": "Posterior ramus of the lateral (sylvian) fissure.",
+   "relations": "The supramarginal gyrus wraps around the posterior ramus. The posterior ramus is not equivalent to the superior temporal sulcus (misconception point).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Lat Fis-post",
+   "category": "cortex"
+  },
+  "160": {
+   "lessons": [
+    1
+   ],
+   "definition": "Posterior ramus of the lateral (sylvian) fissure.",
+   "relations": "The supramarginal gyrus wraps around the posterior ramus. The posterior ramus is not equivalent to the superior temporal sulcus (misconception point).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Lat Fis-post",
+   "category": "cortex"
+  },
+  "161": {
+   "lessons": [
+    2
+   ],
+   "definition": "Thalamic visual relay giving rise to the optic radiation (Session 2).",
+   "relations": "Optic radiation: Meyer loop (anterior) → inferior bank; posterior fibers → superior bank of calcarine sulcus.",
+   "function": "Visual relay.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Lateral geniculate body",
+   "category": "diencephalon"
+  },
+  "162": {
+   "lessons": [
+    2
+   ],
+   "definition": "Thalamic visual relay giving rise to the optic radiation (Session 2).",
+   "relations": "Optic radiation: Meyer loop (anterior) → inferior bank; posterior fibers → superior bank of calcarine sulcus.",
+   "function": "Visual relay.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Lateral geniculate body",
+   "category": "diencephalon"
+  },
+  "163": {
+   "lessons": [
+    2
+   ],
+   "definition": "Lateral: thalamus + hypothalamus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Lateral hypothalamus",
+   "category": "diencephalon"
+  },
+  "164": {
+   "lessons": [
+    2
+   ],
+   "definition": "Lateral: thalamus + hypothalamus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Lateral hypothalamus",
+   "category": "diencephalon"
+  },
+  "165": {
+   "lessons": [
+    2
+   ],
+   "definition": "Surgical mental maps — lateral-to-deep sequence:",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Lateral nucleus",
+   "category": "deep_grey"
+  },
+  "166": {
+   "lessons": [
+    2
+   ],
+   "definition": "Surgical mental maps — lateral-to-deep sequence:",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Lateral nucleus",
+   "category": "deep_grey"
+  },
+  "167": {
+   "lessons": [
+    1
+   ],
+   "definition": "The lateral occipital sulcus divides it into the superior occipital gyrus and the inferior occipital gyrus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Lateral occipital gyrus (Middle occipital gyrus)",
+   "category": "cortex"
+  },
+  "168": {
+   "lessons": [
+    1
+   ],
+   "definition": "The lateral occipital sulcus divides it into the superior occipital gyrus and the inferior occipital gyrus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Lateral occipital gyrus (Middle occipital gyrus)",
+   "category": "cortex"
+  },
+  "169": {
+   "lessons": [
+    3
+   ],
+   "definition": "Fusiform (occipitotemporal) gyrus lateral to the collateral sulcus (mesocortical, Session 3).",
+   "relations": "Basal sequence: inferior temporal → occipitotemporal sulcus → fusiform → collateral sulcus → parahippocampal.",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Lateral occipitotemporal gyrus",
+   "category": "cortex"
+  },
+  "170": {
+   "lessons": [
+    3
+   ],
+   "definition": "Fusiform (occipitotemporal) gyrus lateral to the collateral sulcus (mesocortical, Session 3).",
+   "relations": "Basal sequence: inferior temporal → occipitotemporal sulcus → fusiform → collateral sulcus → parahippocampal.",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Lateral occipitotemporal gyrus",
+   "category": "cortex"
+  },
+  "171": {
+   "lessons": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "definition": "CN VIPontomedullary sulcusLateral pontine surgery",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Lateral pontine branches of basilar artery",
+   "category": "arteries"
+  },
+  "172": {
+   "lessons": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "definition": "CN VIPontomedullary sulcusLateral pontine surgery",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Lateral pontine branches of basilar artery",
+   "category": "arteries"
+  },
+  "173": {
+   "lessons": [
+    1,
+    2
+   ],
+   "definition": "Five parts: frontal horn, body, atrium, occipital horn, temporal horn.",
+   "relations": "The corpus callosum forms the roof of all parts. The lateral wall of the frontal horn is formed mainly by the head of the caudate. The intraparietal sulcus overlies the roof of the atrium and the occipital horn.",
+   "function": "CSF cavity of the cerebral hemisphere.",
+   "clinical_pearl": "Foramen of Monro surgery risks the thalamostriate and septal veins.",
+   "surgical_note": "The tapetum separates the ventricular cavity from the optic radiation; manipulation of the lateral wall of the atrium risks optic radiation injury.",
+   "label": "Lateral ventricle",
+   "category": "ventricles"
+  },
+  "174": {
+   "lessons": [
+    1,
+    2
+   ],
+   "definition": "Five parts: frontal horn, body, atrium, occipital horn, temporal horn.",
+   "relations": "The corpus callosum forms the roof of all parts. The lateral wall of the frontal horn is formed mainly by the head of the caudate. The intraparietal sulcus overlies the roof of the atrium and the occipital horn.",
+   "function": "CSF cavity of the cerebral hemisphere.",
+   "clinical_pearl": "Foramen of Monro surgery risks the thalamostriate and septal veins.",
+   "surgical_note": "The tapetum separates the ventricular cavity from the optic radiation; manipulation of the lateral wall of the atrium risks optic radiation injury.",
+   "label": "Lateral ventricle",
+   "category": "ventricles"
+  },
+  "175": {
+   "lessons": [
+    1
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Lingual gyrus",
+   "category": "cortex"
+  },
+  "176": {
+   "lessons": [
+    1
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Lingual gyrus",
+   "category": "cortex"
+  },
+  "177": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Lingual nerve",
+   "category": "cranial_nerves"
+  },
+  "178": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Lingual nerve",
+   "category": "cranial_nerves"
+  },
+  "179": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Lingula of cerebellum",
+   "category": "cerebellum"
+  },
+  "180": {
+   "lessons": [
+    1
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Lunate sulcus",
+   "category": "cortex"
+  },
+  "181": {
+   "lessons": [
+    1
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Lunate sulcus",
+   "category": "cortex"
+  },
+  "182": {
+   "lessons": [
+    3
+   ],
+   "definition": "Mammillary bodies bound the interpeduncular region superiorly (with tuber cinereum + posterior perforated substance, Session 3).",
+   "relations": "Fornix system (Session 2).",
+   "function": "Limbic (Papez circuit).",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Mamillary body",
+   "category": "diencephalon"
+  },
+  "183": {
+   "lessons": [
+    3
+   ],
+   "definition": "Mammillary bodies bound the interpeduncular region superiorly (with tuber cinereum + posterior perforated substance, Session 3).",
+   "relations": "Fornix system (Session 2).",
+   "function": "Limbic (Papez circuit).",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Mamillary body",
+   "category": "diencephalon"
+  },
+  "184": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Maxillary nerve",
+   "category": "cranial_nerves"
+  },
+  "185": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Maxillary nerve",
+   "category": "cranial_nerves"
+  },
+  "186": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Medial geniculate body",
+   "category": "diencephalon"
+  },
+  "187": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Medial geniculate body",
+   "category": "diencephalon"
+  },
+  "188": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Medial lemniscus",
+   "category": "tracts"
+  },
+  "189": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Medial lemniscus",
+   "category": "tracts"
+  },
+  "190": {
+   "lessons": [
+    3,
+    4
+   ],
+   "definition": "Parahippocampal gyrus medial to the collateral sulcus (allocortical, Session 3); medial temporal lobe anatomy (Session 4).",
+   "relations": "Collateral sulcus separates fusiform (lateral, mesocortical) and parahippocampal (medial, allocortical) gyri.",
+   "function": "Limbic / memory.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Medial occipitotemporal gyrus (Parahippocampal)",
+   "category": "cortex"
+  },
+  "191": {
+   "lessons": [
+    3,
+    4
+   ],
+   "definition": "Parahippocampal gyrus medial to the collateral sulcus (allocortical, Session 3); medial temporal lobe anatomy (Session 4).",
+   "relations": "Collateral sulcus separates fusiform (lateral, mesocortical) and parahippocampal (medial, allocortical) gyri.",
+   "function": "Limbic / memory.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Medial occipitotemporal gyrus (Parahippocampal)",
+   "category": "cortex"
+  },
+  "192": {
+   "lessons": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "definition": "CN VIMedial pontomedullaryBrainstem surgery markerAbducens palsyMidline pontine lesion",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Medial pontine branches of basilar artery",
+   "category": "arteries"
+  },
+  "193": {
+   "lessons": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "definition": "CN VIMedial pontomedullaryBrainstem surgery markerAbducens palsyMidline pontine lesion",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Medial pontine branches of basilar artery",
+   "category": "arteries"
+  },
+  "194": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Mediodorsal nucleus",
+   "category": "diencephalon"
+  },
+  "195": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Mediodorsal nucleus",
+   "category": "diencephalon"
+  },
+  "196": {
+   "lessons": [
+    5
+   ],
+   "definition": "Medulla of the brainstem (Session 5).",
+   "relations": "Suboccipital triangle and vertebral artery relations (Session 5).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Medulla oblongata",
+   "category": "brainstem"
+  },
+  "197": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "V3 branches: posterior meningeal, posterior spinal, and muscular, and occasionally PICA. [2]",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Meningeal branch of maxillary nerve",
+   "category": "cranial_nerves"
+  },
+  "198": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "V3 branches: posterior meningeal, posterior spinal, and muscular, and occasionally PICA. [2]",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Meningeal branch of maxillary nerve",
+   "category": "cranial_nerves"
+  },
+  "199": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "Exposure along the C1 arch is usually kept to about 1.5 cm from the midline on the posterior surface and about 8–10 mm on the superior surface; variants (ponticulus posticus/arcuate foramen, persistent first intersegmental artery) make it unreliable.",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Mental nerve",
+   "category": "cranial_nerves"
+  },
+  "200": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "Exposure along the C1 arch is usually kept to about 1.5 cm from the midline on the posterior surface and about 8–10 mm on the superior surface; variants (ponticulus posticus/arcuate foramen, persistent first intersegmental artery) make it unreliable.",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Mental nerve",
+   "category": "cranial_nerves"
+  },
+  "201": {
+   "lessons": [
+    5
+   ],
+   "definition": "Midbrain of the brainstem 'Rule of Three' organization (Session 5).",
+   "relations": "Brainstem surface anatomy and neurovascular complexes (Session 5).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Midbrain",
+   "category": "brainstem"
+  },
+  "202": {
+   "lessons": [
+    5
+   ],
+   "definition": "Midbrain of the brainstem 'Rule of Three' organization (Session 5).",
+   "relations": "Brainstem surface anatomy and neurovascular complexes (Session 5).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Midbrain",
+   "category": "brainstem"
+  },
+  "203": {
+   "lessons": [
+    2,
+    5
+   ],
+   "definition": "Cerebellar peduncles: superior / middle / inferior",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Middle cerebellar peduncle",
+   "category": "tracts"
+  },
+  "204": {
+   "lessons": [
+    3
+   ],
+   "definition": "M1 (sphenoidal): ICA bifurcation → limen insulae; related to the basal surface (region of origin of proximal perforators).",
+   "relations": "M2 (insular): limen insulae → circular sulci; M3 (opercular): circular sulcus → opercular compartment; M4 (cortical): sylvian fissure → cortical distribution.",
+   "function": "Supplies the lateral convexity via M4 cortical branches.",
+   "clinical_pearl": "M1 is the main perforator-origin segment (lenticulostriate danger zone).",
+   "surgical_note": "Deep Sylvian dissection endangers the lenticulostriate perforators.",
+   "label": "Middle cerebral artery (M1-segment)",
+   "category": "arteries"
+  },
+  "205": {
+   "lessons": [
+    3
+   ],
+   "definition": "M1 (sphenoidal): ICA bifurcation → limen insulae; related to the basal surface (region of origin of proximal perforators).",
+   "relations": "M2 (insular): limen insulae → circular sulci; M3 (opercular): circular sulcus → opercular compartment; M4 (cortical): sylvian fissure → cortical distribution.",
+   "function": "Supplies the lateral convexity via M4 cortical branches.",
+   "clinical_pearl": "M1 is the main perforator-origin segment (lenticulostriate danger zone).",
+   "surgical_note": "Deep Sylvian dissection endangers the lenticulostriate perforators.",
+   "label": "Middle cerebral artery (M1-segment)",
+   "category": "arteries"
+  },
+  "206": {
+   "lessons": [
+    3
+   ],
+   "definition": "M3 (opercular): circular sulcus → opercular compartment; appears at the cortical surface.",
+   "relations": "Sylvian point = terminal loop of the posterior branch of M3 as it exits the fissure, above the medial end of Heschl gyrus.",
+   "function": "",
+   "clinical_pearl": "Sylvian point = posterior M3 loop + posterior insula landmark + medial Heschl reference.",
+   "surgical_note": "",
+   "label": "Middle cerebral artery (M3 segment)",
+   "category": "arteries"
+  },
+  "207": {
+   "lessons": [
+    3
+   ],
+   "definition": "M3 (opercular): circular sulcus → opercular compartment; appears at the cortical surface.",
+   "relations": "Sylvian point = terminal loop of the posterior branch of M3 as it exits the fissure, above the medial end of Heschl gyrus.",
+   "function": "",
+   "clinical_pearl": "Sylvian point = posterior M3 loop + posterior insula landmark + medial Heschl reference.",
+   "surgical_note": "",
+   "label": "Middle cerebral artery (M3-segment)",
+   "category": "arteries"
+  },
+  "208": {
+   "lessons": [
+    1
+   ],
+   "definition": "Frontal-lobe gyrus between the superior and inferior frontal sulci.",
+   "relations": "",
+   "function": "Executive functions (frontal lobe).",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Middle frontal gyrus",
+   "category": "cortex"
+  },
+  "209": {
+   "lessons": [
+    1
+   ],
+   "definition": "Frontal-lobe gyrus between the superior and inferior frontal sulci.",
+   "relations": "",
+   "function": "Executive functions (frontal lobe).",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Middle frontal gyrus",
+   "category": "cortex"
+  },
+  "210": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Middle longitudinal fasciculus",
+   "category": "tracts"
+  },
+  "211": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Middle longitudinal fasciculus",
+   "category": "tracts"
+  },
+  "212": {
+   "lessons": [
+    1,
+    2
+   ],
+   "definition": "Middle temporal gyrus between the superior and inferior temporal sulci.",
+   "relations": "Middle temporal gyrus ← temporal horn (memory layer).",
+   "function": "Language comprehension network.",
+   "clinical_pearl": "",
+   "surgical_note": "Temporal-horn access corridor; roof contains the optic radiation.",
+   "label": "Middle temporal gyrus",
+   "category": "cortex"
+  },
+  "213": {
+   "lessons": [
+    1,
+    2
+   ],
+   "definition": "Middle temporal gyrus between the superior and inferior temporal sulci.",
+   "relations": "Middle temporal gyrus ← temporal horn (memory layer).",
+   "function": "Language comprehension network.",
+   "clinical_pearl": "",
+   "surgical_note": "Temporal-horn access corridor; roof contains the optic radiation.",
+   "label": "Middle temporal gyrus",
+   "category": "cortex"
+  },
+  "214": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Motor nucleus of facial nerve",
+   "category": "brainstem"
+  },
+  "215": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Motor nucleus of facial nerve",
+   "category": "brainstem"
+  },
+  "216": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Motor root of trigeminal nerve",
+   "category": "cranial_nerves"
+  },
+  "217": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Motor root of trigeminal nerve",
+   "category": "cranial_nerves"
+  },
+  "218": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Neurohypophysis",
+   "category": "diencephalon"
+  },
+  "219": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Nodule of vermis",
+   "category": "cerebellum"
+  },
+  "220": {
+   "lessons": [
+    2
+   ],
+   "definition": "Striatum: caudate, putamen, nucleus accumbens",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Nucleus accumbens",
+   "category": "deep_grey"
+  },
+  "221": {
+   "lessons": [
+    2
+   ],
+   "definition": "Striatum: caudate, putamen, nucleus accumbens",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Nucleus accumbens",
+   "category": "deep_grey"
+  },
+  "222": {
+   "lessons": [
+    5
+   ],
+   "definition": "CN VIMedial pontomedullaryBrainstem surgery markerAbducens palsyMidline pontine lesion",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Nucleus of abducens nerve",
+   "category": "brainstem"
+  },
+  "223": {
+   "lessons": [
+    5
+   ],
+   "definition": "CN VIMedial pontomedullaryBrainstem surgery markerAbducens palsyMidline pontine lesion",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Nucleus of abducens nerve",
+   "category": "brainstem"
+  },
+  "224": {
+   "lessons": [
+    5
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Nucleus of oculomotor nerve",
+   "category": "brainstem"
+  },
+  "225": {
+   "lessons": [
+    5
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Nucleus of oculomotor nerve",
+   "category": "brainstem"
+  },
+  "226": {
+   "lessons": [
+    1
+   ],
+   "definition": "The lateral occipital sulcus divides it into the superior occipital gyrus and the inferior occipital gyrus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Occipital pole",
+   "category": "cortex"
+  },
+  "227": {
+   "lessons": [
+    1
+   ],
+   "definition": "The lateral occipital sulcus divides it into the superior occipital gyrus and the inferior occipital gyrus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Occipital pole",
+   "category": "cortex"
+  },
+  "228": {
+   "lessons": [
+    3,
+    4,
+    5
+   ],
+   "definition": "2. Basal temporal–occipital surface",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Occipital sinus",
+   "category": "veins_sinuses"
+  },
+  "229": {
+   "lessons": [
+    1
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Occipitotemporal sulcus (Lateral part)",
+   "category": "cortex"
+  },
+  "230": {
+   "lessons": [
+    1
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Occipitotemporal sulcus (Lateral part)",
+   "category": "cortex"
+  },
+  "231": {
+   "lessons": [
+    3,
+    5
+   ],
+   "definition": "Oculomotor nerve bounding the interpeduncular region laterally (with the apex of the uncus, Session 3).",
+   "relations": "Cranial-nerve exit mapping (Session 5).",
+   "function": "Eye movement / pupil.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Oculomotor nerve (III)",
+   "category": "cranial_nerves"
+  },
+  "232": {
+   "lessons": [
+    3,
+    5
+   ],
+   "definition": "Oculomotor nerve bounding the interpeduncular region laterally (with the apex of the uncus, Session 3).",
+   "relations": "Cranial-nerve exit mapping (Session 5).",
+   "function": "Eye movement / pupil.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Oculomotor nerve (III)",
+   "category": "cranial_nerves"
+  },
+  "233": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "OrbitofrontalICA–APSOlfactory tractAPS accessPerforatorsHeubner arteryFollow the olfactory tract posteriorly",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Olfactory nerve (I)",
+   "category": "cranial_nerves"
+  },
+  "234": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "OrbitofrontalICA–APSOlfactory tractAPS accessPerforatorsHeubner arteryFollow the olfactory tract posteriorly",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Olfactory nerve (I)",
+   "category": "cranial_nerves"
+  },
+  "235": {
+   "lessons": [
+    5
+   ],
+   "definition": "Olive (landmark of the inferior olivary nucleus)",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Olive",
+   "category": "brainstem"
+  },
+  "236": {
+   "lessons": [
+    5
+   ],
+   "definition": "Olive (landmark of the inferior olivary nucleus)",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Olive",
+   "category": "brainstem"
+  },
+  "237": {
+   "lessons": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "definition": "SegmentBoundariesKey FunctionOphthalmicOphA origin → PComA originOrbital + hypothalamic perforatorsCommunicatingPComA → AChAThalamoperforatorsChoroidalAChA → ICA bifurcationDeep perforators + choroidal supply",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Ophthalmic artery",
+   "category": "arteries"
+  },
+  "238": {
+   "lessons": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "definition": "SegmentBoundariesKey FunctionOphthalmicOphA origin → PComA originOrbital + hypothalamic perforatorsCommunicatingPComA → AChAThalamoperforatorsChoroidalAChA → ICA bifurcationDeep perforators + choroidal supply",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Ophthalmic artery",
+   "category": "arteries"
+  },
+  "239": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Ophthalmic nerve",
+   "category": "cranial_nerves"
+  },
+  "240": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Ophthalmic nerve",
+   "category": "cranial_nerves"
+  },
+  "241": {
+   "lessons": [
+    3
+   ],
+   "definition": "Chiasmatic cistern region; the sylvian stem communicates with the carotid/chiasmatic/olfactory cisterns (Session 1).",
+   "relations": "",
+   "function": "Visual pathway crossing.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Optic chiasm",
+   "category": "diencephalon"
+  },
+  "242": {
+   "lessons": [
+    3
+   ],
+   "definition": "Chiasmatic cistern region; the sylvian stem communicates with the carotid/chiasmatic/olfactory cisterns (Session 1).",
+   "relations": "",
+   "function": "Visual pathway crossing.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Optic chiasm",
+   "category": "diencephalon"
+  },
+  "243": {
+   "lessons": [
+    3
+   ],
+   "definition": "Optic nerve of the chiasmatic cistern region (Session 3).",
+   "relations": "",
+   "function": "Vision.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Optic nerve (II)",
+   "category": "cranial_nerves"
+  },
+  "244": {
+   "lessons": [
+    3
+   ],
+   "definition": "Optic nerve of the chiasmatic cistern region (Session 3).",
+   "relations": "",
+   "function": "Vision.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Optic nerve (II)",
+   "category": "cranial_nerves"
+  },
+  "245": {
+   "lessons": [
+    2
+   ],
+   "definition": "Segments: anterior (Meyer loop), middle (macular fibers), posterior (superior bank fibers); terminates on the calcarine sulcus banks.",
+   "relations": "The roof of the temporal horn contains the optic radiation; the tapetum separates it from the ventricle.",
+   "function": "Visual pathway from lateral geniculate body to calcarine cortex.",
+   "clinical_pearl": "Risk of superior quadrantanopia (temporal horn roof / Meyer loop).",
+   "surgical_note": "Dissection of the temporal horn roof risks Meyer loop injury.",
+   "label": "Optic radiation",
+   "category": "tracts"
+  },
+  "246": {
+   "lessons": [
+    2
+   ],
+   "definition": "Segments: anterior (Meyer loop), middle (macular fibers), posterior (superior bank fibers); terminates on the calcarine sulcus banks.",
+   "relations": "The roof of the temporal horn contains the optic radiation; the tapetum separates it from the ventricle.",
+   "function": "Visual pathway from lateral geniculate body to calcarine cortex.",
+   "clinical_pearl": "Risk of superior quadrantanopia (temporal horn roof / Meyer loop).",
+   "surgical_note": "Dissection of the temporal horn roof risks Meyer loop injury.",
+   "label": "Optic radiation",
+   "category": "tracts"
+  },
+  "247": {
+   "lessons": [
+    3
+   ],
+   "definition": "Posteromedial boundary of the anterior perforated substance (Session 3).",
+   "relations": "APS boundaries: anterior olfactory striae; posteromedial optic tract; posterolateral uncus; lateral limen insulae.",
+   "function": "Visual pathway to the lateral geniculate body.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Optic tract",
+   "category": "diencephalon"
+  },
+  "248": {
+   "lessons": [
+    3
+   ],
+   "definition": "Posteromedial boundary of the anterior perforated substance (Session 3).",
+   "relations": "APS boundaries: anterior olfactory striae; posteromedial optic tract; posterolateral uncus; lateral limen insulae.",
+   "function": "Visual pathway to the lateral geniculate body.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Optic tract",
+   "category": "diencephalon"
+  },
+  "249": {
+   "lessons": [
+    1
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Orbital gyri (Frontomarginal gyrus and sulcus)",
+   "category": "cortex"
+  },
+  "250": {
+   "lessons": [
+    1
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Orbital gyri (Frontomarginal gyrus and sulcus)",
+   "category": "cortex"
+  },
+  "251": {
+   "lessons": [
+    3
+   ],
+   "definition": "Orbital gyri arranged around the H-shaped orbital sulcus: anterior, medial, posterior, lateral quadrants (Session 3).",
+   "relations": "Posteromedial orbital lobule = fusion of medial + posterior gyri.",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Orbital gyri",
+   "category": "cortex"
+  },
+  "252": {
+   "lessons": [
+    3
+   ],
+   "definition": "Orbital gyri arranged around the H-shaped orbital sulcus: anterior, medial, posterior, lateral quadrants (Session 3).",
+   "relations": "Posteromedial orbital lobule = fusion of medial + posterior gyri.",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Orbital gyri",
+   "category": "cortex"
+  },
+  "253": {
+   "lessons": [
+    1,
+    3
+   ],
+   "definition": "Pars orbitalis of the inferior frontal gyrus.",
+   "relations": "Fusion area: pars orbitalis ↔ lateral (posterior) orbital gyri (Session 3).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Orbital part of inferior frontal gyrus",
+   "category": "cortex"
+  },
+  "254": {
+   "lessons": [
+    1,
+    3
+   ],
+   "definition": "Pars orbitalis of the inferior frontal gyrus.",
+   "relations": "Fusion area: pars orbitalis ↔ lateral (posterior) orbital gyri (Session 3).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Orbital part of inferior frontal gyrus",
+   "category": "cortex"
+  },
+  "255": {
+   "lessons": [
+    1
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Orbital sulci (H-shaped orbital sulci)",
+   "category": "cortex"
+  },
+  "256": {
+   "lessons": [
+    1
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Orbital sulci (H-shaped orbital sulci)",
+   "category": "cortex"
+  },
+  "257": {
+   "lessons": [
+    1
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Orbital sulci (Lateral Orbital sulcus)",
+   "category": "cortex"
+  },
+  "258": {
+   "lessons": [
+    1
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Orbital sulci (Lateral Orbital sulcus)",
+   "category": "cortex"
+  },
+  "259": {
+   "lessons": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Orbitofrontal branches of anterior cerebral artery",
+   "category": "arteries"
+  },
+  "260": {
+   "lessons": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Orbitofrontal branches of anterior cerebral artery",
+   "category": "arteries"
+  },
+  "261": {
+   "lessons": [
+    1
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Paracentral gyrus and sulcus",
+   "category": "cortex"
+  },
+  "262": {
+   "lessons": [
+    1
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Paracentral gyrus and sulcus",
+   "category": "cortex"
+  },
+  "263": {
+   "lessons": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "definition": "SegmentExtentKey RelationshipsP1Basilar bifurcation → PComAPerforators to midbrainP2APComA → posterior midbrainUncus + AChA + basal veinP2PPosterior margin of midbrain → quadrigeminal cisternPulvinar + hippocampal regionP3Quadrigeminal → calcarine sulcusCortical branchesP4Cortica",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Parietal branches of middle cerebral artery",
+   "category": "arteries"
+  },
+  "264": {
+   "lessons": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "definition": "SegmentExtentKey RelationshipsP1Basilar bifurcation → PComAPerforators to midbrainP2APComA → posterior midbrainUncus + AChA + basal veinP2PPosterior margin of midbrain → quadrigeminal cisternPulvinar + hippocampal regionP3Quadrigeminal → calcarine sulcusCortical branchesP4Cortica",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Parietal branches of middle cerebral artery",
+   "category": "arteries"
+  },
+  "265": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "AICA a3 flocculopeduncularOver the flocculus and middle cerebellar peduncle; bifurcates near CN VII–VIIITumor dissection (vestibular schwannoma, meningioma); anatomy often distorted by tumor [12-13]",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Peduncle of flocculus",
+   "category": "cerebellum"
+  },
+  "266": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "AICA a3 flocculopeduncularOver the flocculus and middle cerebellar peduncle; bifurcates near CN VII–VIIITumor dissection (vestibular schwannoma, meningioma); anatomy often distorted by tumor [12-13]",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Peduncle of flocculus",
+   "category": "cerebellum"
+  },
+  "267": {
+   "lessons": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "definition": "A4–A5: pericallosal (horizontal callosal course)",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Pericallosal artery",
+   "category": "arteries"
+  },
+  "268": {
+   "lessons": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "definition": "A4–A5: pericallosal (horizontal callosal course)",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Pericallosal artery",
+   "category": "arteries"
+  },
+  "269": {
+   "lessons": [
+    1,
+    2
+   ],
+   "definition": "Primary somatosensory cortex (S1), posterior bank of the central sulcus.",
+   "relations": "Aligned with the Heschl gyrus in the coronal plane of the external acoustic meatus.",
+   "function": "Primary somatosensation.",
+   "clinical_pearl": "",
+   "surgical_note": "Postcentral operculum covers the posterior insula.",
+   "label": "Postcentral gyrus",
+   "category": "cortex"
+  },
+  "270": {
+   "lessons": [
+    1,
+    2
+   ],
+   "definition": "Primary somatosensory cortex (S1), posterior bank of the central sulcus.",
+   "relations": "Aligned with the Heschl gyrus in the coronal plane of the external acoustic meatus.",
+   "function": "Primary somatosensation.",
+   "clinical_pearl": "",
+   "surgical_note": "Postcentral operculum covers the posterior insula.",
+   "label": "Postcentral gyrus",
+   "category": "cortex"
+  },
+  "271": {
+   "lessons": [
+    3,
+    4
+   ],
+   "definition": "PCA system of the posterior circulation (Sessions 3–4); part of the ICA–MCA–PCA axis.",
+   "relations": "Perforator intersection zone: MCA–ICA–PCA (Session 4).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Posterior cerebral artery",
+   "category": "arteries"
+  },
+  "272": {
+   "lessons": [
+    3,
+    4
+   ],
+   "definition": "PCA system of the posterior circulation (Sessions 3–4); part of the ICA–MCA–PCA axis.",
+   "relations": "Perforator intersection zone: MCA–ICA–PCA (Session 4).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Posterior cerebral artery",
+   "category": "arteries"
+  },
+  "273": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Posterior commissure",
+   "category": "diencephalon"
+  },
+  "274": {
+   "lessons": [
+    3,
+    4
+   ],
+   "definition": "Communicating segment linking the ICA to the PCA within the circle of Willis axis (Sessions 3–4).",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Posterior communicating artery",
+   "category": "arteries"
+  },
+  "275": {
+   "lessons": [
+    3,
+    4
+   ],
+   "definition": "Communicating segment linking the ICA to the PCA within the circle of Willis axis (Sessions 3–4).",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Posterior communicating artery",
+   "category": "arteries"
+  },
+  "276": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Posterior division of mandibular nerve",
+   "category": "cranial_nerves"
+  },
+  "277": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Posterior division of mandibular nerve",
+   "category": "cranial_nerves"
+  },
+  "278": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Posterior hypothalamus",
+   "category": "diencephalon"
+  },
+  "279": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Posterior hypothalamus",
+   "category": "diencephalon"
+  },
+  "280": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "PICA — cerebellar artery of the posterior fossa triad (Sessions 5–6).",
+   "relations": "Cerebellar arteries: PICA / AICA / SCA (Session 6).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Posterior inferior cerebellar artery",
+   "category": "arteries"
+  },
+  "281": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "PICA — cerebellar artery of the posterior fossa triad (Sessions 5–6).",
+   "relations": "Cerebellar arteries: PICA / AICA / SCA (Session 6).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Posterior inferior cerebellar artery",
+   "category": "arteries"
+  },
+  "282": {
+   "lessons": [
+    2
+   ],
+   "definition": "Posterior limbCorticospinal tract in the anterior half (face ← arm ← leg, anterior to posterior); superior thalamic radiation (VPL/VPM ← S1 and VL ← motor cortex); parietopontine fibers posteriorlySuperior part: MCA lateral lenticulostriates; inferior part: AChA",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Posterior thalamic radiation",
+   "category": "tracts"
+  },
+  "283": {
+   "lessons": [
+    2
+   ],
+   "definition": "Posterior limbCorticospinal tract in the anterior half (face ← arm ← leg, anterior to posterior); superior thalamic radiation (VPL/VPM ← S1 and VL ← motor cortex); parietopontine fibers posteriorlySuperior part: MCA lateral lenticulostriates; inferior part: AChA",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Posterior thalamic radiation",
+   "category": "tracts"
+  },
+  "284": {
+   "lessons": [
+    1,
+    2
+   ],
+   "definition": "Primary motor cortex (M1), anterior bank of the central sulcus.",
+   "relations": "Overlies the posterior limb of the internal capsule and the posterior part of the lentiform nucleus.",
+   "function": "Primary motor cortex; hand area marked by the omega-shaped hand knob.",
+   "clinical_pearl": "Omega sign = the most reliable MRI marker of the hand motor cortex.",
+   "surgical_note": "Posterior insula surgery threatens the corticospinal tract / internal capsule deep to this region.",
+   "label": "Precentral gyrus",
+   "category": "cortex"
+  },
+  "285": {
+   "lessons": [
+    1,
+    2
+   ],
+   "definition": "Primary motor cortex (M1), anterior bank of the central sulcus.",
+   "relations": "Overlies the posterior limb of the internal capsule and the posterior part of the lentiform nucleus.",
+   "function": "Primary motor cortex; hand area marked by the omega-shaped hand knob.",
+   "clinical_pearl": "Omega sign = the most reliable MRI marker of the hand motor cortex.",
+   "surgical_note": "Posterior insula surgery threatens the corticospinal tract / internal capsule deep to this region.",
+   "label": "Precentral gyrus",
+   "category": "cortex"
+  },
+  "286": {
+   "lessons": [
+    1,
+    4
+   ],
+   "definition": "Medial parietal cortex (medial continuation of the superior parietal lobule).",
+   "relations": "Medial hemispheric surface organization (Session 4).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Precuneus",
+   "category": "cortex"
+  },
+  "287": {
+   "lessons": [
+    1,
+    4
+   ],
+   "definition": "Medial parietal cortex (medial continuation of the superior parietal lobule).",
+   "relations": "Medial hemispheric surface organization (Session 4).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Precuneus",
+   "category": "cortex"
+  },
+  "288": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Preoptic hypothalamus",
+   "category": "diencephalon"
+  },
+  "289": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Preoptic hypothalamus",
+   "category": "diencephalon"
+  },
+  "290": {
+   "lessons": [
+    2,
+    3
+   ],
+   "definition": "Posterior thalamic nucleus; the sylvian point correlates with the atrial/thalamic pulvinar image (Session 3).",
+   "relations": "Thalamus organization (Session 2).",
+   "function": "",
+   "clinical_pearl": "Sylvian point angiographic correlation: medial end of Heschl gyrus; posterior limit of the insula; atrial/thalamic pulvinar image.",
+   "surgical_note": "",
+   "label": "Pulvinar",
+   "category": "diencephalon"
+  },
+  "291": {
+   "lessons": [
+    2,
+    3
+   ],
+   "definition": "Posterior thalamic nucleus; the sylvian point correlates with the atrial/thalamic pulvinar image (Session 3).",
+   "relations": "Thalamus organization (Session 2).",
+   "function": "",
+   "clinical_pearl": "Sylvian point angiographic correlation: medial end of Heschl gyrus; posterior limit of the insula; atrial/thalamic pulvinar image.",
+   "surgical_note": "",
+   "label": "Pulvinar",
+   "category": "diencephalon"
+  },
+  "292": {
+   "lessons": [
+    5
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Red nucleus",
+   "category": "brainstem"
+  },
+  "293": {
+   "lessons": [
+    5
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Red nucleus",
+   "category": "brainstem"
+  },
+  "294": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Reticulospinal tract",
+   "category": "tracts"
+  },
+  "295": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Reticulospinal tract",
+   "category": "tracts"
+  },
+  "296": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Septal nuclei",
+   "category": "deep_grey"
+  },
+  "297": {
+   "lessons": [
+    1
+   ],
+   "definition": "Main sulci: superior frontal sulcus, inferior frontal sulcus, precentral sulcus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Inferior frontal sulcus",
+   "category": "cortex"
+  },
+  "298": {
+   "lessons": [
+    1
+   ],
+   "definition": "Main sulci: superior frontal sulcus, inferior frontal sulcus, precentral sulcus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Inferior frontal sulcus",
+   "category": "cortex"
+  },
+  "299": {
+   "lessons": [
+    1
+   ],
+   "definition": "Main sulci: superior temporal sulcus, inferior temporal sulcus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Inferior temporal sulcus",
+   "category": "cortex"
+  },
+  "300": {
+   "lessons": [
+    1
+   ],
+   "definition": "Main sulci: superior temporal sulcus, inferior temporal sulcus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Inferior temporal sulcus",
+   "category": "cortex"
+  },
+  "301": {
+   "lessons": [
+    1,
+    2
+   ],
+   "definition": "Intraparietal sulcus of the parietal lobe.",
+   "relations": "Overlies the roof of the atrium and the occipital horn.",
+   "function": "",
+   "clinical_pearl": "Intraparietal sulcus ← roof of the atrium (memory layer).",
+   "surgical_note": "Ventricular access landmark (abstraction table).",
+   "label": "Intraparietal sulcus",
+   "category": "cortex"
+  },
+  "302": {
+   "lessons": [
+    1,
+    2
+   ],
+   "definition": "Intraparietal sulcus of the parietal lobe.",
+   "relations": "Overlies the roof of the atrium and the occipital horn.",
+   "function": "",
+   "clinical_pearl": "Intraparietal sulcus ← roof of the atrium (memory layer).",
+   "surgical_note": "Ventricular access landmark (abstraction table).",
+   "label": "Intraparietal sulcus",
+   "category": "cortex"
+  },
+  "303": {
+   "lessons": [
+    3
+   ],
+   "definition": "Olfactory sulcus/tract dividing the basal frontal lobe: medially gyrus rectus, laterally the orbital surface (Session 3).",
+   "relations": "Anterior boundary of the APS: olfactory striae.",
+   "function": "",
+   "clinical_pearl": "Landmark for tracing the ICA bifurcation via the olfactory tract (APS surgical significance).",
+   "surgical_note": "",
+   "label": "Olfactory sulcus",
+   "category": "cortex"
+  },
+  "304": {
+   "lessons": [
+    3
+   ],
+   "definition": "Olfactory sulcus/tract dividing the basal frontal lobe: medially gyrus rectus, laterally the orbital surface (Session 3).",
+   "relations": "Anterior boundary of the APS: olfactory striae.",
+   "function": "",
+   "clinical_pearl": "Landmark for tracing the ICA bifurcation via the olfactory tract (APS surgical significance).",
+   "surgical_note": "",
+   "label": "Olfactory sulcus",
+   "category": "cortex"
+  },
+  "305": {
+   "lessons": [
+    1,
+    2
+   ],
+   "definition": "Pars opercularis of the inferior frontal gyrus.",
+   "relations": "Pars triangularis/opercularis cover the anterior insula.",
+   "function": "Language production (Broca region, dominant side).",
+   "clinical_pearl": "Inferior frontal/parietal resections on the dominant side carry aphasia risk.",
+   "surgical_note": "The apex of pars triangularis points toward the sylvian trifurcation.",
+   "label": "Opercular part of inferior frontal gyrus",
+   "category": "cortex"
+  },
+  "306": {
+   "lessons": [
+    1,
+    2
+   ],
+   "definition": "Pars opercularis of the inferior frontal gyrus.",
+   "relations": "Pars triangularis/opercularis cover the anterior insula.",
+   "function": "Language production (Broca region, dominant side).",
+   "clinical_pearl": "Inferior frontal/parietal resections on the dominant side carry aphasia risk.",
+   "surgical_note": "The apex of pars triangularis points toward the sylvian trifurcation.",
+   "label": "Opercular part of inferior frontal gyrus",
+   "category": "cortex"
+  },
+  "307": {
+   "lessons": [
+    1
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Paracentral sulcus",
+   "category": "cortex"
+  },
+  "308": {
+   "lessons": [
+    1
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Paracentral sulcus",
+   "category": "cortex"
+  },
+  "309": {
+   "lessons": [
+    1
+   ],
+   "definition": "The sylvian, callosal, parietooccipital, and collateral sulci are continuous in 100% of cases.",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Parieto-occipital sulcus",
+   "category": "cortex"
+  },
+  "310": {
+   "lessons": [
+    1
+   ],
+   "definition": "The sylvian, callosal, parietooccipital, and collateral sulci are continuous in 100% of cases.",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Parieto-occipital sulcus",
+   "category": "cortex"
+  },
+  "311": {
+   "lessons": [
+    4,
+    5
+   ],
+   "definition": "Pineal region at the posterior third ventricle / quadrigeminal area (Sessions 4–5 context).",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Pineal gland",
+   "category": "diencephalon"
+  },
+  "312": {
+   "lessons": [
+    5
+   ],
+   "definition": "Pons of the brainstem (Session 5).",
+   "relations": "Cranial-nerve exit mapping and posterior-fossa arterial triad (Session 5).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Pons",
+   "category": "brainstem"
+  },
+  "313": {
+   "lessons": [
+    5
+   ],
+   "definition": "Pons of the brainstem (Session 5).",
+   "relations": "Cranial-nerve exit mapping and posterior-fossa arterial triad (Session 5).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Pons",
+   "category": "brainstem"
+  },
+  "314": {
+   "lessons": [
+    1
+   ],
+   "definition": "Main sulci: postcentral sulcus, intraparietal sulcus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Postcentral sulcus",
+   "category": "cortex"
+  },
+  "315": {
+   "lessons": [
+    1
+   ],
+   "definition": "Main sulci: postcentral sulcus, intraparietal sulcus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Postcentral sulcus",
+   "category": "cortex"
+  },
+  "316": {
+   "lessons": [
+    3,
+    4,
+    5
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Posterior intercavernous sinus",
+   "category": "veins_sinuses"
+  },
+  "317": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Posterior quadrangular lobule",
+   "category": "cerebellum"
+  },
+  "318": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Posterior quadrangular lobule",
+   "category": "cerebellum"
+  },
+  "319": {
+   "lessons": [
+    1
+   ],
+   "definition": "Main sulci: superior frontal sulcus, inferior frontal sulcus, precentral sulcus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Precentral sulcus (inferior part)",
+   "category": "cortex"
+  },
+  "320": {
+   "lessons": [
+    1
+   ],
+   "definition": "Main sulci: superior frontal sulcus, inferior frontal sulcus, precentral sulcus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Precentral sulcus (inferior part)",
+   "category": "cortex"
+  },
+  "321": {
+   "lessons": [
+    1
+   ],
+   "definition": "Main sulci: superior frontal sulcus, inferior frontal sulcus, precentral sulcus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Precentral sulcus (Superior part)",
+   "category": "cortex"
+  },
+  "322": {
+   "lessons": [
+    1
+   ],
+   "definition": "Main sulci: superior frontal sulcus, inferior frontal sulcus, precentral sulcus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Precentral sulcus (Superior part)",
+   "category": "cortex"
+  },
+  "323": {
+   "lessons": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Proximal lateral striate branches",
+   "category": "arteries"
+  },
+  "324": {
+   "lessons": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Proximal lateral striate branches",
+   "category": "arteries"
+  },
+  "325": {
+   "lessons": [
+    1,
+    2
+   ],
+   "definition": "Lateral lentiform nucleus of the basal ganglia.",
+   "relations": "Lateral-to-deep sequence: operculum → insula → extreme capsule → claustrum → external capsule → putamen → internal capsule → thalamus.",
+   "function": "Basal ganglia component of the central core.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Putamen",
+   "category": "deep_grey"
+  },
+  "326": {
+   "lessons": [
+    1,
+    2
+   ],
+   "definition": "Lateral lentiform nucleus of the basal ganglia.",
+   "relations": "Lateral-to-deep sequence: operculum → insula → extreme capsule → claustrum → external capsule → putamen → internal capsule → thalamus.",
+   "function": "Basal ganglia component of the central core.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Putamen",
+   "category": "deep_grey"
+  },
+  "327": {
+   "lessons": [
+    5
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Pyramid of medulla oblongata",
+   "category": "brainstem"
+  },
+  "328": {
+   "lessons": [
+    5
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Pyramid of medulla oblongata",
+   "category": "brainstem"
+  },
+  "329": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Pyramis of vermis",
+   "category": "cerebellum"
+  },
+  "330": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Sensory root of trigeminal nerve",
+   "category": "cranial_nerves"
+  },
+  "331": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Sensory root of trigeminal nerve",
+   "category": "cranial_nerves"
+  },
+  "332": {
+   "lessons": [
+    1
+   ],
+   "definition": "Septal wall of the frontal horn; anterior septal veins drain the frontal ventricular region (Session 3).",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "Foramen of Monro surgery risks the thalamostriate and septal veins (Session 2).",
+   "surgical_note": "",
+   "label": "Septum pellucidum",
+   "category": "ventricles"
+  },
+  "333": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "Sigmoid sinus of the posterior fossa (Session 5 sinus landmarks; Session 6 CPA region).",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Sigmoid sinus",
+   "category": "veins_sinuses"
+  },
+  "334": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "Sigmoid sinus of the posterior fossa (Session 5 sinus landmarks; Session 6 CPA region).",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Sigmoid sinus",
+   "category": "veins_sinuses"
+  },
+  "335": {
+   "lessons": [
+    3
+   ],
+   "definition": "Gyrus rectus medial to the olfactory sulcus on the basal frontal surface (Session 3).",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Straight gyrus (Gyrus rectus)",
+   "category": "cortex"
+  },
+  "336": {
+   "lessons": [
+    3
+   ],
+   "definition": "Gyrus rectus medial to the olfactory sulcus on the basal frontal surface (Session 3).",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Straight gyrus (Gyrus rectus)",
+   "category": "cortex"
+  },
+  "337": {
+   "lessons": [
+    4
+   ],
+   "definition": "Straight sinus of the deep venous system (Session 4 deep venous system).",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Straight sinus",
+   "category": "veins_sinuses"
+  },
+  "338": {
+   "lessons": [
+    2,
+    5
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Stria medullaris thalami",
+   "category": "diencephalon"
+  },
+  "339": {
+   "lessons": [
+    2,
+    5
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Stria medullaris thalami",
+   "category": "diencephalon"
+  },
+  "340": {
+   "lessons": [
+    2
+   ],
+   "definition": "Fiber arrangement on the temporal horn roof (superficial ← deep): ventral external capsule, anterior commissure, Meyer loop, acoustic radiation, sublentiform capsule, stria terminalis/caudate tail, tapetum. (OpenEvidence) [8]",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Stria terminalis",
+   "category": "white_matter"
+  },
+  "341": {
+   "lessons": [
+    2
+   ],
+   "definition": "Fiber arrangement on the temporal horn roof (superficial ← deep): ventral external capsule, anterior commissure, Meyer loop, acoustic radiation, sublentiform capsule, stria terminalis/caudate tail, tapetum. (OpenEvidence) [8]",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Stria terminalis",
+   "category": "white_matter"
+  },
+  "342": {
+   "lessons": [
+    1
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Subparietal sulcus",
+   "category": "cortex"
+  },
+  "343": {
+   "lessons": [
+    1
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Subparietal sulcus",
+   "category": "cortex"
+  },
+  "344": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Substantia nigra",
+   "category": "deep_grey"
+  },
+  "345": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Substantia nigra",
+   "category": "deep_grey"
+  },
+  "346": {
+   "lessons": [
+    2
+   ],
+   "definition": "Subthalamic nucleus = motor modulation of the indirect pathway",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Subthalamic nucleus",
+   "category": "deep_grey"
+  },
+  "347": {
+   "lessons": [
+    2
+   ],
+   "definition": "Subthalamic nucleus = motor modulation of the indirect pathway",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Subthalamic nucleus",
+   "category": "deep_grey"
+  },
+  "348": {
+   "lessons": [
+    1
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Sulcus interm prim-Jensen",
+   "category": "cortex"
+  },
+  "349": {
+   "lessons": [
+    1
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Sulcus interm prim-Jensen",
+   "category": "cortex"
+  },
+  "350": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "SCA — superior cerebellar artery of the posterior fossa triad (Sessions 5–6).",
+   "relations": "Cerebellar arteries: PICA / AICA / SCA (Session 6).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior cerebellar artery",
+   "category": "arteries"
+  },
+  "351": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "SCA — superior cerebellar artery of the posterior fossa triad (Sessions 5–6).",
+   "relations": "Cerebellar arteries: PICA / AICA / SCA (Session 6).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior cerebellar artery",
+   "category": "arteries"
+  },
+  "352": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "Cerebellar peduncles: superior / middle / inferior",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Base of peduncle",
+   "category": "cerebellum"
+  },
+  "353": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "Cerebellar peduncles: superior / middle / inferior",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Base of peduncle",
+   "category": "cerebellum"
+  },
+  "354": {
+   "lessons": [
+    2,
+    5
+   ],
+   "definition": "Cerebellar peduncles: superior / middle / inferior",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior cerebellar peduncle",
+   "category": "tracts"
+  },
+  "355": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "Cerebellar peduncles: superior / middle / inferior",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior cerebellar peduncle",
+   "category": "cerebellum"
+  },
+  "356": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "Cerebellar peduncles: superior / middle / inferior",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior cerebellar peduncle",
+   "category": "cerebellum"
+  },
+  "357": {
+   "lessons": [
+    5
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior colliculus",
+   "category": "brainstem"
+  },
+  "358": {
+   "lessons": [
+    5
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior colliculus",
+   "category": "brainstem"
+  },
+  "359": {
+   "lessons": [
+    1
+   ],
+   "definition": "Frontal-lobe gyrus above the superior frontal sulcus.",
+   "relations": "The superior frontal/precentral configuration mirrors the superior parietal/postcentral configuration.",
+   "function": "Executive functions (frontal lobe: motor cortex, language production, executive functions).",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior frontal gyrus",
+   "category": "cortex"
+  },
+  "360": {
+   "lessons": [
+    1
+   ],
+   "definition": "Frontal-lobe gyrus above the superior frontal sulcus.",
+   "relations": "The superior frontal/precentral configuration mirrors the superior parietal/postcentral configuration.",
+   "function": "Executive functions (frontal lobe: motor cortex, language production, executive functions).",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior frontal gyrus",
+   "category": "cortex"
+  },
+  "361": {
+   "lessons": [
+    1
+   ],
+   "definition": "Main sulci: superior frontal sulcus, inferior frontal sulcus, precentral sulcus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior frontal sulcus",
+   "category": "cortex"
+  },
+  "362": {
+   "lessons": [
+    1
+   ],
+   "definition": "Main sulci: superior frontal sulcus, inferior frontal sulcus, precentral sulcus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior frontal sulcus",
+   "category": "cortex"
+  },
+  "363": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior longitudinal fasciculus I",
+   "category": "tracts"
+  },
+  "364": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior longitudinal fasciculus I",
+   "category": "tracts"
+  },
+  "365": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior longitudinal fasciculus II",
+   "category": "tracts"
+  },
+  "366": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior longitudinal fasciculus II",
+   "category": "tracts"
+  },
+  "367": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior longitudinal fasciculus III",
+   "category": "tracts"
+  },
+  "368": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior longitudinal fasciculus III",
+   "category": "tracts"
+  },
+  "369": {
+   "lessons": [
+    1
+   ],
+   "definition": "The lateral occipital sulcus divides it into the superior occipital gyrus and the inferior occipital gyrus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior occipital gyri",
+   "category": "cortex"
+  },
+  "370": {
+   "lessons": [
+    1
+   ],
+   "definition": "The lateral occipital sulcus divides it into the superior occipital gyrus and the inferior occipital gyrus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior occipital gyri",
+   "category": "cortex"
+  },
+  "371": {
+   "lessons": [
+    1
+   ],
+   "definition": "Superior parietal lobule above the intraparietal sulcus.",
+   "relations": "Medially, the superior parietal lobule continues as the precuneus.",
+   "function": "Somatosensation, spatial integration.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior parietal lobule",
+   "category": "cortex"
+  },
+  "372": {
+   "lessons": [
+    1
+   ],
+   "definition": "Superior parietal lobule above the intraparietal sulcus.",
+   "relations": "Medially, the superior parietal lobule continues as the precuneus.",
+   "function": "Somatosensation, spatial integration.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior parietal lobule",
+   "category": "cortex"
+  },
+  "373": {
+   "lessons": [
+    3,
+    4,
+    5
+   ],
+   "definition": "Drainage target: superior and inferior petrosal sinuses",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior petrosal sinus",
+   "category": "veins_sinuses"
+  },
+  "374": {
+   "lessons": [
+    3,
+    4,
+    5
+   ],
+   "definition": "Drainage target: superior and inferior petrosal sinuses",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior petrosal sinus",
+   "category": "veins_sinuses"
+  },
+  "375": {
+   "lessons": [
+    3
+   ],
+   "definition": "Superior sagittal sinus (SSS); frontal/parietal superficial drainage flows to the SSS or the superficial sylvian vein (Session 3).",
+   "relations": "Vein of Trolard (superior anastomotic) connects the sylvian fissure to the SSS — the largest superior bridging vein, parietal dominance.",
+   "function": "",
+   "clinical_pearl": "The vein of Trolard connects the superior sagittal sinus to the sylvian fissure (board fact).",
+   "surgical_note": "",
+   "label": "Superior sagittal sinus",
+   "category": "veins_sinuses"
+  },
+  "376": {
+   "lessons": [
+    5
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior salivatory nucleus",
+   "category": "brainstem"
+  },
+  "377": {
+   "lessons": [
+    5
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior salivatory nucleus",
+   "category": "brainstem"
+  },
+  "378": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior semilunar lobule",
+   "category": "cerebellum"
+  },
+  "379": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior semilunar lobule",
+   "category": "cerebellum"
+  },
+  "380": {
+   "lessons": [
+    1
+   ],
+   "definition": "Superior temporal gyrus of the temporal lobe.",
+   "relations": "Deep relations of the temporal lobe: temporal horn, optic radiation, amygdala, hippocampus.",
+   "function": "Language comprehension network (temporal lobe).",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior temporal gyrus (Lateral part)",
+   "category": "cortex"
+  },
+  "381": {
+   "lessons": [
+    1
+   ],
+   "definition": "Superior temporal gyrus of the temporal lobe.",
+   "relations": "Deep relations of the temporal lobe: temporal horn, optic radiation, amygdala, hippocampus.",
+   "function": "Language comprehension network (temporal lobe).",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior temporal gyrus (Lateral part)",
+   "category": "cortex"
+  },
+  "382": {
+   "lessons": [
+    1
+   ],
+   "definition": "Main sulci: superior temporal sulcus, inferior temporal sulcus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior temporal sulcus",
+   "category": "cortex"
+  },
+  "383": {
+   "lessons": [
+    1
+   ],
+   "definition": "Main sulci: superior temporal sulcus, inferior temporal sulcus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior temporal sulcus",
+   "category": "cortex"
+  },
+  "384": {
+   "lessons": [
+    2
+   ],
+   "definition": "Anterior limbAnterior thalamic radiation (MD/anterior nuclei ↔ prefrontal, cingulate); frontopontine fibers; caudate–putamen bridgesRecurrent artery of Heubner / ACA perforators (medial lenticulostriates); superior part from MCA lenticulostriates",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior thalamic radiation",
+   "category": "tracts"
+  },
+  "385": {
+   "lessons": [
+    2
+   ],
+   "definition": "Anterior limbAnterior thalamic radiation (MD/anterior nuclei ↔ prefrontal, cingulate); frontopontine fibers; caudate–putamen bridgesRecurrent artery of Heubner / ACA perforators (medial lenticulostriates); superior part from MCA lenticulostriates",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Superior thalamic radiation",
+   "category": "tracts"
+  },
+  "386": {
+   "lessons": [
+    1,
+    2
+   ],
+   "definition": "Inferior parietal lobule gyrus wrapping around the posterior ramus of the sylvian fissure.",
+   "relations": "",
+   "function": "Language integration; somatosensation / spatial integration (parietal lobe).",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Supramarginal gyrus",
+   "category": "cortex"
+  },
+  "387": {
+   "lessons": [
+    1,
+    2
+   ],
+   "definition": "Inferior parietal lobule gyrus wrapping around the posterior ramus of the sylvian fissure.",
+   "relations": "",
+   "function": "Language integration; somatosensation / spatial integration (parietal lobe).",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Supramarginal gyrus",
+   "category": "cortex"
+  },
+  "388": {
+   "lessons": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "definition": "Early temporal branches: supply the temporal pole",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Temporal branches of middle cerebral artery",
+   "category": "arteries"
+  },
+  "389": {
+   "lessons": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "definition": "Early temporal branches: supply the temporal pole",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Temporal branches of middle cerebral artery",
+   "category": "arteries"
+  },
+  "390": {
+   "lessons": [
+    1
+   ],
+   "definition": "Planum temporale: posterior/middle transverse temporal gyri.",
+   "relations": "",
+   "function": "Language comprehension network.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Temporal plane",
+   "category": "cortex"
+  },
+  "391": {
+   "lessons": [
+    1
+   ],
+   "definition": "Planum temporale: posterior/middle transverse temporal gyri.",
+   "relations": "",
+   "function": "Language comprehension network.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Temporal plane",
+   "category": "cortex"
+  },
+  "392": {
+   "lessons": [
+    1
+   ],
+   "definition": "Main sulci: superior temporal sulcus, inferior temporal sulcus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Temporal pole",
+   "category": "cortex"
+  },
+  "393": {
+   "lessons": [
+    1
+   ],
+   "definition": "Main sulci: superior temporal sulcus, inferior temporal sulcus",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Temporal pole",
+   "category": "cortex"
+  },
+  "394": {
+   "lessons": [
+    5
+   ],
+   "definition": "Tentorium separating the posterior fossa (Session 5).",
+   "relations": "Deep temporal drainage via tentorial venous channels (Session 3).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Tentorium cerebelli",
+   "category": "meninges_dura"
+  },
+  "395": {
+   "lessons": [
+    5
+   ],
+   "definition": "Tentorium separating the posterior fossa (Session 5).",
+   "relations": "Deep temporal drainage via tentorial venous channels (Session 3).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Tentorium cerebelli",
+   "category": "meninges_dura"
+  },
+  "396": {
+   "lessons": [
+    2
+   ],
+   "definition": "Midline diencephalic ventricle between the thalami.",
+   "relations": "Choroidal fissure opening avoids traversing the thalamus (lesson).",
+   "function": "CSF pathway between the lateral ventricles (via Monro) and the aqueduct.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Third ventricle",
+   "category": "ventricles"
+  },
+  "397": {
+   "lessons": [
+    5
+   ],
+   "definition": "Cerebellar tonsil at the foramen magnum (Session 5: cerebellum + fourth ventricle).",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Tonsil of cerebellum",
+   "category": "cerebellum"
+  },
+  "398": {
+   "lessons": [
+    5
+   ],
+   "definition": "Cerebellar tonsil at the foramen magnum (Session 5: cerebellum + fourth ventricle).",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Tonsil of cerebellum",
+   "category": "cerebellum"
+  },
+  "399": {
+   "lessons": [
+    1
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Transverse frontopolar gyrus and sulcus",
+   "category": "cortex"
+  },
+  "400": {
+   "lessons": [
+    1
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Transverse frontopolar gyrus and sulcus",
+   "category": "cortex"
+  },
+  "401": {
+   "lessons": [
+    1
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Transverse occipital sulcus",
+   "category": "cortex"
+  },
+  "402": {
+   "lessons": [
+    1
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Transverse occipital sulcus",
+   "category": "cortex"
+  },
+  "403": {
+   "lessons": [
+    3,
+    5
+   ],
+   "definition": "Transverse sinus; the vein of Labbé (inferior anastomotic) connects the sylvian fissure to the transverse sinus.",
+   "relations": "Deep temporal drainage goes via tentorial channels to the transverse/sigmoid junction (Session 3). Posterior fossa sinus landmarks (Session 5).",
+   "function": "",
+   "clinical_pearl": "The vein of Labbé is the main lateral temporal venous bridge to the transverse sinus (board fact).",
+   "surgical_note": "",
+   "label": "Transverse sinus",
+   "category": "veins_sinuses"
+  },
+  "404": {
+   "lessons": [
+    3,
+    5
+   ],
+   "definition": "Transverse sinus; the vein of Labbé (inferior anastomotic) connects the sylvian fissure to the transverse sinus.",
+   "relations": "Deep temporal drainage goes via tentorial channels to the transverse/sigmoid junction (Session 3). Posterior fossa sinus landmarks (Session 5).",
+   "function": "",
+   "clinical_pearl": "The vein of Labbé is the main lateral temporal venous bridge to the transverse sinus (board fact).",
+   "surgical_note": "",
+   "label": "Transverse sinus",
+   "category": "veins_sinuses"
+  },
+  "405": {
+   "lessons": [
+    1
+   ],
+   "definition": "Heschl gyrus = anterior transverse temporal gyrus; planum temporale = posterior/middle transverse temporal gyri.",
+   "relations": "The postcentral gyrus and Heschl gyrus are aligned with the coronal plane of the external acoustic meatus. The sylvian point lies above the medial end of Heschl gyrus (Session 3).",
+   "function": "Auditory cortex (Heschl = auditory).",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Transverse temporal gyri",
+   "category": "cortex"
+  },
+  "406": {
+   "lessons": [
+    1
+   ],
+   "definition": "Heschl gyrus = anterior transverse temporal gyrus; planum temporale = posterior/middle transverse temporal gyri.",
+   "relations": "The postcentral gyrus and Heschl gyrus are aligned with the coronal plane of the external acoustic meatus. The sylvian point lies above the medial end of Heschl gyrus (Session 3).",
+   "function": "Auditory cortex (Heschl = auditory).",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Transverse temporal gyri",
+   "category": "cortex"
+  },
+  "407": {
+   "lessons": [
+    1,
+    2
+   ],
+   "definition": "Pars triangularis, divided by the anterior horizontal and anterior ascending rami of the sylvian fissure.",
+   "relations": "Its apex points toward the sylvian trifurcation, which corresponds deep to it to the anterior limiting sulcus of the insula.",
+   "function": "Language production (Broca region, dominant side).",
+   "clinical_pearl": "The apex of pars triangularis marks the anterior horn and the anterior limit of the insula; the pterion overlies the sylvian trifurcation / anterior limit of the insula.",
+   "surgical_note": "Pterion ← pars triangularis ← anterior horn ← anterior limit of the basal ganglia (memory layer).",
+   "label": "Triangular part of inferior frontal gyrus",
+   "category": "cortex"
+  },
+  "408": {
+   "lessons": [
+    1,
+    2
+   ],
+   "definition": "Pars triangularis, divided by the anterior horizontal and anterior ascending rami of the sylvian fissure.",
+   "relations": "Its apex points toward the sylvian trifurcation, which corresponds deep to it to the anterior limiting sulcus of the insula.",
+   "function": "Language production (Broca region, dominant side).",
+   "clinical_pearl": "The apex of pars triangularis marks the anterior horn and the anterior limit of the insula; the pterion overlies the sylvian trifurcation / anterior limit of the insula.",
+   "surgical_note": "Pterion ← pars triangularis ← anterior horn ← anterior limit of the basal ganglia (memory layer).",
+   "label": "Triangular part of inferior frontal gyrus",
+   "category": "cortex"
+  },
+  "409": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "Trigeminal nerve of the posterior fossa / CPA region (Sessions 5–6).",
+   "relations": "CPA region anatomy (Session 6).",
+   "function": "Facial sensation / mastication.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Trigeminal nerve (V)",
+   "category": "cranial_nerves"
+  },
+  "410": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "Trigeminal nerve of the posterior fossa / CPA region (Sessions 5–6).",
+   "relations": "CPA region anatomy (Session 6).",
+   "function": "Facial sensation / mastication.",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Trigeminal nerve (V)",
+   "category": "cranial_nerves"
+  },
+  "411": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Trochlear nerve (IV)",
+   "category": "cranial_nerves"
+  },
+  "412": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Trochlear nerve (IV)",
+   "category": "cranial_nerves"
+  },
+  "413": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Tuber of vermis",
+   "category": "cerebellum"
+  },
+  "414": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Tuberal hypothalamus",
+   "category": "diencephalon"
+  },
+  "415": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Tuberal hypothalamus",
+   "category": "diencephalon"
+  },
+  "416": {
+   "lessons": [
+    1,
+    2
+   ],
+   "definition": "The limen insulae is formed by the uncinate fasciculus covered by gray matter (Session 1).",
+   "relations": "The limen insulae forms the transition between the carotid cistern and the sylvian fissure.",
+   "function": "",
+   "clinical_pearl": "The insular pole differs from the limen insulae (misconception point).",
+   "surgical_note": "",
+   "label": "Uncinate fasciculus",
+   "category": "tracts"
+  },
+  "417": {
+   "lessons": [
+    1,
+    2
+   ],
+   "definition": "The limen insulae is formed by the uncinate fasciculus covered by gray matter (Session 1).",
+   "relations": "The limen insulae forms the transition between the carotid cistern and the sylvian fissure.",
+   "function": "",
+   "clinical_pearl": "The insular pole differs from the limen insulae (misconception point).",
+   "surgical_note": "",
+   "label": "Uncinate fasciculus",
+   "category": "tracts"
+  },
+  "418": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Uvula of vermis",
+   "category": "cerebellum"
+  },
+  "419": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Vagus nerve (X)",
+   "category": "cranial_nerves"
+  },
+  "420": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Vagus nerve (X)",
+   "category": "cranial_nerves"
+  },
+  "421": {
+   "lessons": [
+    2
+   ],
+   "definition": "Fiber arrangement on the temporal horn roof (superficial ← deep): ventral external capsule, anterior commissure, Meyer loop, acoustic radiation, sublentiform capsule, stria terminalis/caudate tail, tapetum. (OpenEvidence) [8]",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Ventral anterior nucleus",
+   "category": "diencephalon"
+  },
+  "422": {
+   "lessons": [
+    2
+   ],
+   "definition": "Fiber arrangement on the temporal horn roof (superficial ← deep): ventral external capsule, anterior commissure, Meyer loop, acoustic radiation, sublentiform capsule, stria terminalis/caudate tail, tapetum. (OpenEvidence) [8]",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Ventral anterior nucleus",
+   "category": "diencephalon"
+  },
+  "423": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Ventral laterodorsal nucleus",
+   "category": "diencephalon"
+  },
+  "424": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Ventral laterodorsal nucleus",
+   "category": "diencephalon"
+  },
+  "425": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Ventral lateroventral nucleus",
+   "category": "diencephalon"
+  },
+  "426": {
+   "lessons": [
+    2
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Ventral lateroventral nucleus",
+   "category": "diencephalon"
+  },
+  "427": {
+   "lessons": [
+    5
+   ],
+   "definition": "Vertebral artery V-segments of the posterior fossa (Session 5, incl. V3 subsegments supplement).",
+   "relations": "Suboccipital triangle contents include the vertebral artery (Session 5).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Vertebral artery",
+   "category": "arteries"
+  },
+  "428": {
+   "lessons": [
+    5
+   ],
+   "definition": "Vertebral artery V-segments of the posterior fossa (Session 5, incl. V3 subsegments supplement).",
+   "relations": "Suboccipital triangle contents include the vertebral artery (Session 5).",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Vertebral artery",
+   "category": "arteries"
+  },
+  "429": {
+   "lessons": [
+    6
+   ],
+   "definition": "Vestibulocochlear (VIII) component of the CPA / IAC complex (Session 6).",
+   "relations": "IAC fundus arrangement (Session 6 supplement).",
+   "function": "Hearing / balance.",
+   "clinical_pearl": "",
+   "surgical_note": "Retrosigmoid corridor structures at risk: VII/VIII, AICA, sigmoid sinus (taxonomy).",
+   "label": "Vestibular nerve",
+   "category": "cranial_nerves"
+  },
+  "430": {
+   "lessons": [
+    6
+   ],
+   "definition": "Vestibulocochlear (VIII) component of the CPA / IAC complex (Session 6).",
+   "relations": "IAC fundus arrangement (Session 6 supplement).",
+   "function": "Hearing / balance.",
+   "clinical_pearl": "",
+   "surgical_note": "Retrosigmoid corridor structures at risk: VII/VIII, AICA, sigmoid sinus (taxonomy).",
+   "label": "Vestibular nerve",
+   "category": "cranial_nerves"
+  },
+  "431": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Vestibular nuclei",
+   "category": "brainstem"
+  },
+  "432": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Vestibular nuclei",
+   "category": "brainstem"
+  },
+  "433": {
+   "lessons": [
+    2
+   ],
+   "definition": "TapetumBetween ventricle/optic radiationVision preservationQuadrantanopiaDTI white-matter sheet",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "White matter of telencephalon",
+   "category": "white_matter"
+  },
+  "434": {
+   "lessons": [
+    2
+   ],
+   "definition": "TapetumBetween ventricle/optic radiationVision preservationQuadrantanopiaDTI white-matter sheet",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "White matter of telencephalon",
+   "category": "white_matter"
+  },
+  "435": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "Superior vermis (central lobule, culmen)",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Wing of central lobule",
+   "category": "cerebellum"
+  },
+  "436": {
+   "lessons": [
+    5,
+    6
+   ],
+   "definition": "Superior vermis (central lobule, culmen)",
+   "relations": "",
+   "function": "",
+   "clinical_pearl": "",
+   "surgical_note": "",
+   "label": "Wing of central lobule",
+   "category": "cerebellum"
+  }
+ }
+}

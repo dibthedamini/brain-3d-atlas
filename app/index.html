@@ -24,6 +24,7 @@
         <button type="button" data-mode="lesions" class="mode-btn">Lesions</button>
         <button type="button" data-mode="approaches" class="mode-btn">Approaches</button>
         <button type="button" data-mode="tours" class="mode-btn">Tours</button>
+        <button type="button" data-mode="zones" class="mode-btn">Entry Zones</button>
         <button type="button" data-mode="quiz" class="mode-btn">Quiz</button>
       </nav>
       <button id="btn-panel" class="btn mobile-only" type="button">Panels</button>
@@ -57,9 +58,11 @@
         </div>
         <div class="tool-bar" role="toolbar" aria-label="Viewer tools">
           <button type="button" id="btn-rotate" aria-pressed="false">⟳ Rotate</button>
+          <button type="button" id="btn-microscope" aria-pressed="false">◎ Microscope</button>
           <button type="button" id="btn-fullscreen">⛶ Fullscreen</button>
           <button type="button" id="btn-screenshot">▣ Screenshot</button>
         </div>
+        <div id="microscope-vignette" class="microscope-vignette" hidden aria-hidden="true"></div>
         <div id="tour-bar" class="tour-bar" hidden>
           <div class="tour-head">
             <strong id="tour-title"></strong>
@@ -77,6 +80,7 @@
           <div class="tour-head">
             <strong>Quiz — find the structure</strong>
             <span id="quiz-score" class="muted small">Score 0 / 0</span>
+            <span id="quiz-streak" class="muted small">Streak 0</span>
             <button type="button" id="btn-quiz-exit">Exit quiz ✕</button>
           </div>
           <p class="tour-step-text">Click: <strong id="quiz-target">—</strong></p>
@@ -141,7 +145,7 @@
 
         <section class="panel mode-panel" id="panel-lesions" hidden>
           <h2>Lesions</h2>
-          <p class="muted small">Six teaching lesions placed at their typical site. Select one to show its marker and neighboring structures.</p>
+          <p class="muted small">Fourteen teaching lesions placed at their typical site. Select one to show its marker and neighboring structures.</p>
           <div id="lesions-list" class="pick-list"></div>
           <div id="lesion-detail" hidden>
             <div id="lesion-name" class="info-name"></div>
@@ -152,6 +156,7 @@
             <div class="info-section"><div class="info-label">Board pearl</div><p id="lesion-pearl"></p></div>
             <div class="info-section"><div class="info-label">Related approach preset</div><div id="lesion-approaches" class="lesson-links"></div></div>
             <div class="info-section"><div class="info-label">Related lesson</div><div id="lesion-lessons" class="lesson-links"></div></div>
+            <div class="info-section" id="lesion-oe-wrap" hidden><div class="info-label">Source</div><div id="lesion-oe" class="lesson-links"></div></div>
             <div class="info-actions"><button type="button" id="btn-lesion-clear">Hide lesion</button></div>
           </div>
         </section>
@@ -167,6 +172,7 @@
             <div class="info-section"><div class="info-label">Target / At risk</div><p id="approach-structures"></p></div>
             <div class="info-section"><div class="info-label">Reachable lesions</div><div id="approach-lesions" class="lesson-links"></div></div>
             <div class="info-section"><div class="info-label">Related lesson</div><div id="approach-lessons" class="lesson-links"></div></div>
+            <div class="info-section" id="approach-oe-wrap" hidden><div class="info-label">Source</div><div id="approach-oe" class="lesson-links"></div></div>
             <div class="info-actions"><button type="button" id="btn-approach-clear">Clear preset</button></div>
           </div>
         </section>
@@ -177,9 +183,41 @@
           <div id="tours-list" class="pick-list"></div>
         </section>
 
+        <section class="panel mode-panel" id="panel-zones" hidden>
+          <h2>Entry Zones &amp; DBS</h2>
+          <p class="muted small">Brainstem safe entry zones (OpenEvidence Q3). Select a zone to show its marker on the brainstem; click a marker on the model for details.</p>
+          <div id="zones-list" class="pick-list"></div>
+          <div id="zone-detail" hidden>
+            <div id="zone-name" class="info-name"></div>
+            <div class="info-section"><div class="info-label">Safe entry</div><p id="zone-text"></p></div>
+            <div class="info-section"><div class="info-label">Avoid</div><p id="zone-avoid"></p></div>
+            <div class="info-actions"><button type="button" id="btn-zone-clear">Hide zone markers</button></div>
+          </div>
+          <label class="check-row">
+            <input type="checkbox" id="chk-dbs" />
+            <span>Show DBS targets (Vim · STN · GPi · ANT)</span>
+          </label>
+          <div id="dbs-list" class="pick-list"></div>
+          <div id="dbs-detail" hidden>
+            <div id="dbs-name" class="info-name"></div>
+            <div class="info-section"><div class="info-label">Target</div><p id="dbs-text"></p></div>
+            <div class="info-section"><div class="info-label">Risk</div><p id="dbs-risk"></p></div>
+          </div>
+        </section>
+
         <section class="panel mode-panel" id="panel-quiz" hidden>
           <h2>Quiz</h2>
           <p class="muted small">Names are hidden. Find the named structure on the model and click it.</p>
+          <label class="quality-box" style="margin-bottom:8px">Category
+            <select id="quiz-category" aria-label="Quiz category">
+              <option value="all" selected>All structures</option>
+              <option value="vessels">Vessels</option>
+              <option value="nerves">Cranial nerves</option>
+              <option value="tracts">Tracts</option>
+              <option value="deep">Deep structures</option>
+              <option value="cortex">Cortex</option>
+            </select>
+          </label>
           <div class="info-actions"><button type="button" id="btn-quiz-start">Start quiz</button></div>
           <p class="muted small" id="quiz-hint">Tip: use Layers to isolate a system if you get stuck.</p>
         </section>

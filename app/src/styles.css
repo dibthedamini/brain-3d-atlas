@@ -188,6 +188,20 @@ button[aria-pressed="true"] { background: #111; color: #fff; }
   background: #111; color: #fff; padding: 2px 6px; border: 1px solid #fff; white-space: nowrap;
 }
 
+/* Phase 3: microscope vignette + zone/DBS markers */
+.microscope-vignette {
+  position: absolute; inset: 0; z-index: 11; pointer-events: none;
+  background: radial-gradient(ellipse at center, transparent 52%, rgba(0,0,0,.55) 100%);
+}
+.zone-label {
+  font-family: "Courier Prime", Courier, monospace; font-size: 10px; font-weight: 700;
+  background: #fff; color: #111; padding: 2px 6px; border: 1.5px solid #111; white-space: nowrap;
+}
+.dbs-label {
+  font-family: "Courier Prime", Courier, monospace; font-size: 10px; font-weight: 700;
+  background: #111; color: #fff; padding: 2px 6px; border: 1px solid #fff; white-space: nowrap;
+}
+
 @media (max-width: 900px) {
   .mobile-only { display: inline-block; }
   #stage-wrap { flex-direction: column; }

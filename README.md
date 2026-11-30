@@ -1,6 +1,6 @@
 # Brain 3D Atlas — Interactive Neurosurgical Anatomy
 
-Interactive 3D brain anatomy atlas for neurosurgery residents, built with Three.js (Vite + vanilla Three.js). Live demo: http://206.1.100.15/brain-3d/
+Interactive 3D brain anatomy atlas for neurosurgery residents, built with Three.js (Vite + vanilla Three.js). Live demo: https://brain.neurocamp.ir/
 
 ## What's inside
 
